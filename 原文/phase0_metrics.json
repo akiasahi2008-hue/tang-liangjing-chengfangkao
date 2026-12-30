@@ -1,0 +1,245 @@
+{
+  "A_shidianguji_OCR": {
+    "chapters": {
+      "巻首": {
+        "chapter_id": "1lb2c1edy0xmn",
+        "url": "https://www.shidianguji.com/book/CADAL02086802/chapter/1lb2c1edy0xmn",
+        "paragraphs": 2,
+        "raw": {
+          "chars": 360,
+          "cjk": 315
+        },
+        "cleaned": {
+          "chars": 353,
+          "cjk": 308
+        },
+        "noise_removed_chars": 7,
+        "noise_keyword_paragraphs_raw": 1,
+        "noise_keyword_paragraphs_cleaned": 0,
+        "noise_paragraph_chars": 308
+      },
+      "卷一": {
+        "chapter_id": "1lb2cf5aele04",
+        "url": "https://www.shidianguji.com/book/CADAL02086802/chapter/1lb2cf5aele04",
+        "paragraphs": 117,
+        "raw": {
+          "chars": 5023,
+          "cjk": 4188
+        },
+        "cleaned": {
+          "chars": 4786,
+          "cjk": 4000
+        },
+        "noise_removed_chars": 223,
+        "noise_keyword_paragraphs_raw": 30,
+        "noise_keyword_paragraphs_cleaned": 0,
+        "noise_paragraph_chars": 1240
+      },
+      "卷二": {
+        "chapter_id": "1lb2cf7yhuofz",
+        "url": "https://www.shidianguji.com/book/CADAL02086802/chapter/1lb2cf7yhuofz",
+        "paragraphs": 80,
+        "raw": {
+          "chars": 2469,
+          "cjk": 2100
+        },
+        "cleaned": {
+          "chars": 2339,
+          "cjk": 1996
+        },
+        "noise_removed_chars": 124,
+        "noise_keyword_paragraphs_raw": 17,
+        "noise_keyword_paragraphs_cleaned": 0,
+        "noise_paragraph_chars": 745
+      },
+      "卷三": {
+        "chapter_id": "1lb2cfc8coc9z",
+        "url": "https://www.shidianguji.com/book/CADAL02086802/chapter/1lb2cfc8coc9z",
+        "paragraphs": 200,
+        "raw": {
+          "chars": 6717,
+          "cjk": 5738
+        },
+        "cleaned": {
+          "chars": 6497,
+          "cjk": 5569
+        },
+        "noise_removed_chars": 211,
+        "noise_keyword_paragraphs_raw": 29,
+        "noise_keyword_paragraphs_cleaned": 0,
+        "noise_paragraph_chars": 748
+      },
+      "卷四": {
+        "chapter_id": "1lb2cfgiyp1yf",
+        "url": "https://www.shidianguji.com/book/CADAL02086802/chapter/1lb2cfgiyp1yf",
+        "paragraphs": 199,
+        "raw": {
+          "chars": 6173,
+          "cjk": 5250
+        },
+        "cleaned": {
+          "chars": 5989,
+          "cjk": 5093
+        },
+        "noise_removed_chars": 179,
+        "noise_keyword_paragraphs_raw": 29,
+        "noise_keyword_paragraphs_cleaned": 0,
+        "noise_paragraph_chars": 1128
+      },
+      "卷五": {
+        "chapter_id": "1lb2cfmrre6nb",
+        "url": "https://www.shidianguji.com/book/CADAL02086802/chapter/1lb2cfmrre6nb",
+        "paragraphs": 394,
+        "raw": {
+          "chars": 9086,
+          "cjk": 7509
+        },
+        "cleaned": {
+          "chars": 8713,
+          "cjk": 7236
+        },
+        "noise_removed_chars": 358,
+        "noise_keyword_paragraphs_raw": 49,
+        "noise_keyword_paragraphs_cleaned": 0,
+        "noise_paragraph_chars": 976
+      }
+    },
+    "totals": {
+      "paragraphs": 990,
+      "raw_chars": 29468,
+      "raw_cjk": 24785,
+      "cleaned_chars": 28324,
+      "cleaned_cjk": 23894,
+      "noise_removed_chars": 1095,
+      "noise_paragraphs": 154,
+      "noise_paragraph_chars": 4837
+    },
+    "breakdown": {
+      "長安分(卷一〜四)": {
+        "paragraphs": 596,
+        "raw_chars": 20382,
+        "raw_cjk": 17276,
+        "cleaned_chars": 19611
+      },
+      "洛陽分(卷五)": {
+        "paragraphs": 394,
+        "raw_chars": 9086,
+        "raw_cjk": 7509,
+        "cleaned_chars": 8713
+      }
+    }
+  },
+  "B1_ctext_273359": {
+    "edition": "唐兩京城坊考（底本表示なし）",
+    "url": "https://ctext.org/wiki.pl?if=gb&res=273359",
+    "chapters": {
+      "卷一": {
+        "paragraphs": 42,
+        "chars": 21797,
+        "cjk": 17692
+      },
+      "卷二": {
+        "paragraphs": 35,
+        "chars": 10313,
+        "cjk": 8335
+      },
+      "卷三": {
+        "paragraphs": 80,
+        "chars": 30900,
+        "cjk": 25490
+      },
+      "卷四": {
+        "paragraphs": 107,
+        "chars": 23474,
+        "cjk": 19364
+      },
+      "卷五": {
+        "paragraphs": 237,
+        "chars": 29497,
+        "cjk": 23812
+      }
+    },
+    "totals": {
+      "paragraphs": 501,
+      "chars": 115981,
+      "cjk": 94693
+    }
+  },
+  "B2_ctext_2136684": {
+    "edition": "《畿輔叢書》本《唐兩京城坊攷》＋校補記（黟程鴻詔伯敷）",
+    "url": "https://ctext.org/wiki.pl?if=gb&res=2136684",
+    "chapters": {
+      "卷一": {
+        "paragraphs": 57,
+        "chars": 22461,
+        "cjk": 17750,
+        "main_cjk": 3695,
+        "notes_cjk": 14055
+      },
+      "卷二": {
+        "paragraphs": 51,
+        "chars": 10350,
+        "cjk": 8331,
+        "main_cjk": 1554,
+        "notes_cjk": 6777
+      },
+      "卷三": {
+        "paragraphs": 111,
+        "chars": 31612,
+        "cjk": 25489,
+        "main_cjk": 4141,
+        "notes_cjk": 21348
+      },
+      "卷四": {
+        "paragraphs": 163,
+        "chars": 24090,
+        "cjk": 19380,
+        "main_cjk": 3132,
+        "notes_cjk": 16248
+      },
+      "卷五": {
+        "paragraphs": 364,
+        "chars": 29106,
+        "cjk": 22897,
+        "main_cjk": 4190,
+        "notes_cjk": 18707
+      },
+      "校補記_程鴻詔": {
+        "paragraphs": 241,
+        "chars": 15209,
+        "cjk": 11144,
+        "main_cjk": 10449,
+        "notes_cjk": 695
+      }
+    },
+    "totals": {
+      "paragraphs": 987,
+      "chars": 132828,
+      "cjk": 104991,
+      "main_cjk": 27161,
+      "notes_cjk": 77830
+    }
+  },
+  "C_LiJianchao": {
+    "title": "増訂唐両京城坊考（増订唐两京城坊考）",
+    "author": "清・徐松撰、李健超増訂",
+    "publisher": "三秦出版社",
+    "edition_1996": {
+      "year": 1996,
+      "pages": 438,
+      "isbn": "7-80546-874-5"
+    },
+    "edition_2006": {
+      "year": 2006,
+      "pages": 503,
+      "isbn": "978-7-80736-047-6",
+      "note": "修訂版・簡体字"
+    },
+    "public_etext": "確認できず（正規の電子テキストなし。図書館蔵書・印刷本のみ）",
+    "copyright_note": "現代の校訂・増補を含む著作物。利用には権利者の許諾が必要。底本には採用していない。",
+    "sources": [
+      "CiNii Books BA79716735 / BA33818362",
+      "北京大学医学図書館 OPAC 等の所蔵目録"
+    ]
+  }
+}

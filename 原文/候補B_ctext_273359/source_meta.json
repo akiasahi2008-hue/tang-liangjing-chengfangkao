@@ -1,0 +1,48 @@
+{
+  "source": "Chinese Text Project Wiki",
+  "url": "https://ctext.org/wiki.pl?if=gb&res=273359",
+  "fetched": "2026-12-30",
+  "edition": "唐兩京城坊考（底本表示なし）",
+  "chapters": {
+    "卷一": {
+      "chapter_id": 397803,
+      "url": "https://ctext.org/wiki.pl?if=gb&chapter=397803",
+      "sections": 5,
+      "paragraphs": 42,
+      "chars": 21796,
+      "cjk": 17692
+    },
+    "卷二": {
+      "chapter_id": 671906,
+      "url": "https://ctext.org/wiki.pl?if=gb&chapter=671906",
+      "sections": 1,
+      "paragraphs": 35,
+      "chars": 10312,
+      "cjk": 8335
+    },
+    "卷三": {
+      "chapter_id": 761911,
+      "url": "https://ctext.org/wiki.pl?if=gb&chapter=761911",
+      "sections": 0,
+      "paragraphs": 80,
+      "chars": 30899,
+      "cjk": 25490
+    },
+    "卷四": {
+      "chapter_id": 58944,
+      "url": "https://ctext.org/wiki.pl?if=gb&chapter=58944",
+      "sections": 5,
+      "paragraphs": 107,
+      "chars": 23473,
+      "cjk": 19364
+    },
+    "卷五": {
+      "chapter_id": 296920,
+      "url": "https://ctext.org/wiki.pl?if=gb&chapter=296920",
+      "sections": 15,
+      "paragraphs": 237,
+      "chars": 29496,
+      "cjk": 23812
+    }
+  }
+}

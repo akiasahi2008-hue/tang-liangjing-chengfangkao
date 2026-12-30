@@ -1,0 +1,107 @@
+{
+  "source": "識典古籍",
+  "book_url": "https://www.shidianguji.com/book/CADAL02086802",
+  "book_id": "CADAL02086802",
+  "edition": "連筠簃叢書本（清道光28年/1848年刊）OCR",
+  "fetched": "2026-12-30",
+  "extraction": "ブラウザで各巻ページを表示し、本文段落 p.i4upjN9E の innerText を取得",
+  "text_warning": "文字はすべてOCR結果。原文の表記は変更していない。整形本文は明白な版心混入のみ除去した暫定版。",
+  "chapters": {
+    "巻首": {
+      "chapter_id": "1lb2c1edy0xmn",
+      "url": "https://www.shidianguji.com/book/CADAL02086802/chapter/1lb2c1edy0xmn",
+      "paragraphs": 2,
+      "raw": {
+        "chars": 360,
+        "cjk": 315
+      },
+      "cleaned": {
+        "chars": 353,
+        "cjk": 308
+      },
+      "noise_removed_chars": 7,
+      "noise_keyword_paragraphs_raw": 1,
+      "noise_keyword_paragraphs_cleaned": 0
+    },
+    "卷一": {
+      "chapter_id": "1lb2cf5aele04",
+      "url": "https://www.shidianguji.com/book/CADAL02086802/chapter/1lb2cf5aele04",
+      "paragraphs": 117,
+      "raw": {
+        "chars": 5023,
+        "cjk": 4188
+      },
+      "cleaned": {
+        "chars": 4786,
+        "cjk": 4000
+      },
+      "noise_removed_chars": 223,
+      "noise_keyword_paragraphs_raw": 30,
+      "noise_keyword_paragraphs_cleaned": 0
+    },
+    "卷二": {
+      "chapter_id": "1lb2cf7yhuofz",
+      "url": "https://www.shidianguji.com/book/CADAL02086802/chapter/1lb2cf7yhuofz",
+      "paragraphs": 80,
+      "raw": {
+        "chars": 2469,
+        "cjk": 2100
+      },
+      "cleaned": {
+        "chars": 2339,
+        "cjk": 1996
+      },
+      "noise_removed_chars": 124,
+      "noise_keyword_paragraphs_raw": 17,
+      "noise_keyword_paragraphs_cleaned": 0
+    },
+    "卷三": {
+      "chapter_id": "1lb2cfc8coc9z",
+      "url": "https://www.shidianguji.com/book/CADAL02086802/chapter/1lb2cfc8coc9z",
+      "paragraphs": 200,
+      "raw": {
+        "chars": 6717,
+        "cjk": 5738
+      },
+      "cleaned": {
+        "chars": 6497,
+        "cjk": 5569
+      },
+      "noise_removed_chars": 211,
+      "noise_keyword_paragraphs_raw": 29,
+      "noise_keyword_paragraphs_cleaned": 0
+    },
+    "卷四": {
+      "chapter_id": "1lb2cfgiyp1yf",
+      "url": "https://www.shidianguji.com/book/CADAL02086802/chapter/1lb2cfgiyp1yf",
+      "paragraphs": 199,
+      "raw": {
+        "chars": 6173,
+        "cjk": 5250
+      },
+      "cleaned": {
+        "chars": 5989,
+        "cjk": 5093
+      },
+      "noise_removed_chars": 179,
+      "noise_keyword_paragraphs_raw": 29,
+      "noise_keyword_paragraphs_cleaned": 0
+    },
+    "卷五": {
+      "chapter_id": "1lb2cfmrre6nb",
+      "url": "https://www.shidianguji.com/book/CADAL02086802/chapter/1lb2cfmrre6nb",
+      "paragraphs": 394,
+      "raw": {
+        "chars": 9086,
+        "cjk": 7509
+      },
+      "cleaned": {
+        "chars": 8713,
+        "cjk": 7236
+      },
+      "noise_removed_chars": 358,
+      "noise_keyword_paragraphs_raw": 49,
+      "noise_keyword_paragraphs_cleaned": 0
+    }
+  }
+}

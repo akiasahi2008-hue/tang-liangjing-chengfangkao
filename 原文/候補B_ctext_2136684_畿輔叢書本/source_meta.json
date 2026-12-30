@@ -1,0 +1,56 @@
+{
+  "source": "Chinese Text Project Wiki",
+  "url": "https://ctext.org/wiki.pl?if=gb&res=2136684",
+  "fetched": "2026-12-30",
+  "edition": "《畿輔叢書》本《唐兩京城坊攷》＋校補記（黟程鴻詔伯敷）",
+  "chapters": {
+    "卷一": {
+      "chapter_id": 7553049,
+      "url": "https://ctext.org/wiki.pl?if=gb&chapter=7553049",
+      "sections": 0,
+      "paragraphs": 57,
+      "chars": 22460,
+      "cjk": 17750
+    },
+    "卷二": {
+      "chapter_id": 4217898,
+      "url": "https://ctext.org/wiki.pl?if=gb&chapter=4217898",
+      "sections": 0,
+      "paragraphs": 51,
+      "chars": 10349,
+      "cjk": 8331
+    },
+    "卷三": {
+      "chapter_id": 4075980,
+      "url": "https://ctext.org/wiki.pl?if=gb&chapter=4075980",
+      "sections": 0,
+      "paragraphs": 111,
+      "chars": 31611,
+      "cjk": 25489
+    },
+    "卷四": {
+      "chapter_id": 5893599,
+      "url": "https://ctext.org/wiki.pl?if=gb&chapter=5893599",
+      "sections": 0,
+      "paragraphs": 163,
+      "chars": 24089,
+      "cjk": 19380
+    },
+    "卷五": {
+      "chapter_id": 598794,
+      "url": "https://ctext.org/wiki.pl?if=gb&chapter=598794",
+      "sections": 0,
+      "paragraphs": 364,
+      "chars": 29105,
+      "cjk": 22897
+    },
+    "校補記_程鴻詔": {
+      "chapter_id": 7024281,
+      "url": "https://ctext.org/wiki.pl?if=gb&chapter=7024281",
+      "sections": 0,
+      "paragraphs": 241,
+      "chars": 15208,
+      "cjk": 11144
+    }
+  }
+}

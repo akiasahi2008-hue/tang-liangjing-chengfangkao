@@ -1,0 +1,692 @@
+{
+  "method": "漢字のみ・OpenCC t2s・文字n-gram包含率。既存出典は各プロジェクトの原文ファイル（読み取り専用）。",
+  "n_primary": 8,
+  "source_lengths_cjk": {
+    "長安志": 108828,
+    "両京新記": 5941,
+    "類編長安志": 107250,
+    "洛陽伽藍記": 28829
+  },
+  "tang_texts": {
+    "B1_full": {
+      "lengths_cjk": {
+        "卷一": 17691,
+        "卷二": 8330,
+        "卷三": 25486,
+        "卷四": 19363,
+        "卷五": 23810
+      }
+    },
+    "B2_main_only": {
+      "lengths_cjk": {
+        "卷一": 3648,
+        "卷二": 1549,
+        "卷三": 4139,
+        "卷四": 3117,
+        "卷五": 4138
+      }
+    }
+  },
+  "overlap": {
+    "B1_full": {
+      "4": {
+        "全体": {
+          "長安志": {
+            "tang_covered": 0.2011,
+            "source_covered": 0.1833,
+            "shared_ngrams": 17282
+          },
+          "両京新記": {
+            "tang_covered": 0.0203,
+            "source_covered": 0.3115,
+            "shared_ngrams": 1747
+          },
+          "類編長安志": {
+            "tang_covered": 0.0811,
+            "source_covered": 0.0722,
+            "shared_ngrams": 6974
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0014,
+            "source_covered": 0.0044,
+            "shared_ngrams": 122
+          }
+        },
+        "長安分(卷一〜四)": {
+          "長安志": {
+            "tang_covered": 0.2603,
+            "source_covered": 0.181,
+            "shared_ngrams": 17066
+          },
+          "両京新記": {
+            "tang_covered": 0.0266,
+            "source_covered": 0.3111,
+            "shared_ngrams": 1745
+          },
+          "類編長安志": {
+            "tang_covered": 0.1038,
+            "source_covered": 0.0705,
+            "shared_ngrams": 6808
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0015,
+            "source_covered": 0.0035,
+            "shared_ngrams": 99
+          }
+        },
+        "洛陽分(卷五)": {
+          "長安志": {
+            "tang_covered": 0.0382,
+            "source_covered": 0.0087,
+            "shared_ngrams": 819
+          },
+          "両京新記": {
+            "tang_covered": 0.0032,
+            "source_covered": 0.0123,
+            "shared_ngrams": 69
+          },
+          "類編長安志": {
+            "tang_covered": 0.0214,
+            "source_covered": 0.0048,
+            "shared_ngrams": 460
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.002,
+            "source_covered": 0.0016,
+            "shared_ngrams": 44
+          }
+        }
+      },
+      "6": {
+        "全体": {
+          "長安志": {
+            "tang_covered": 0.1595,
+            "source_covered": 0.1405,
+            "shared_ngrams": 14668
+          },
+          "両京新記": {
+            "tang_covered": 0.0137,
+            "source_covered": 0.214,
+            "shared_ngrams": 1257
+          },
+          "類編長安志": {
+            "tang_covered": 0.0527,
+            "source_covered": 0.0466,
+            "shared_ngrams": 4843
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0001,
+            "shared_ngrams": 3
+          }
+        },
+        "長安分(卷一〜四)": {
+          "長安志": {
+            "tang_covered": 0.21,
+            "source_covered": 0.1402,
+            "shared_ngrams": 14633
+          },
+          "両京新記": {
+            "tang_covered": 0.018,
+            "source_covered": 0.214,
+            "shared_ngrams": 1257
+          },
+          "類編長安志": {
+            "tang_covered": 0.0691,
+            "source_covered": 0.0463,
+            "shared_ngrams": 4814
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 1
+          }
+        },
+        "洛陽分(卷五)": {
+          "長安志": {
+            "tang_covered": 0.0074,
+            "source_covered": 0.0016,
+            "shared_ngrams": 167
+          },
+          "両京新記": {
+            "tang_covered": 0.0001,
+            "source_covered": 0.0005,
+            "shared_ngrams": 3
+          },
+          "類編長安志": {
+            "tang_covered": 0.003,
+            "source_covered": 0.0007,
+            "shared_ngrams": 68
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0001,
+            "source_covered": 0.0001,
+            "shared_ngrams": 2
+          }
+        }
+      },
+      "8": {
+        "全体": {
+          "長安志": {
+            "tang_covered": 0.1302,
+            "source_covered": 0.1131,
+            "shared_ngrams": 12136
+          },
+          "両京新記": {
+            "tang_covered": 0.0097,
+            "source_covered": 0.1526,
+            "shared_ngrams": 903
+          },
+          "類編長安志": {
+            "tang_covered": 0.0399,
+            "source_covered": 0.0351,
+            "shared_ngrams": 3718
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 0
+          }
+        },
+        "長安分(卷一〜四)": {
+          "長安志": {
+            "tang_covered": 0.172,
+            "source_covered": 0.113,
+            "shared_ngrams": 12127
+          },
+          "両京新記": {
+            "tang_covered": 0.0128,
+            "source_covered": 0.1526,
+            "shared_ngrams": 903
+          },
+          "類編長安志": {
+            "tang_covered": 0.0527,
+            "source_covered": 0.0351,
+            "shared_ngrams": 3712
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 0
+          }
+        },
+        "洛陽分(卷五)": {
+          "長安志": {
+            "tang_covered": 0.0025,
+            "source_covered": 0.0005,
+            "shared_ngrams": 56
+          },
+          "両京新記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 0
+          },
+          "類編長安志": {
+            "tang_covered": 0.0009,
+            "source_covered": 0.0002,
+            "shared_ngrams": 20
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 0
+          }
+        }
+      },
+      "10": {
+        "全体": {
+          "長安志": {
+            "tang_covered": 0.107,
+            "source_covered": 0.0926,
+            "shared_ngrams": 10013
+          },
+          "両京新記": {
+            "tang_covered": 0.0072,
+            "source_covered": 0.1138,
+            "shared_ngrams": 675
+          },
+          "類編長安志": {
+            "tang_covered": 0.0316,
+            "source_covered": 0.0278,
+            "shared_ngrams": 2960
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 0
+          }
+        },
+        "長安分(卷一〜四)": {
+          "長安志": {
+            "tang_covered": 0.1416,
+            "source_covered": 0.0926,
+            "shared_ngrams": 10010
+          },
+          "両京新記": {
+            "tang_covered": 0.0095,
+            "source_covered": 0.1138,
+            "shared_ngrams": 675
+          },
+          "類編長安志": {
+            "tang_covered": 0.0418,
+            "source_covered": 0.0278,
+            "shared_ngrams": 2957
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 0
+          }
+        },
+        "洛陽分(卷五)": {
+          "長安志": {
+            "tang_covered": 0.0009,
+            "source_covered": 0.0002,
+            "shared_ngrams": 20
+          },
+          "両京新記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 0
+          },
+          "類編長安志": {
+            "tang_covered": 0.0005,
+            "source_covered": 0.0001,
+            "shared_ngrams": 12
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 0
+          }
+        }
+      }
+    },
+    "B2_main_only": {
+      "4": {
+        "全体": {
+          "長安志": {
+            "tang_covered": 0.2711,
+            "source_covered": 0.0409,
+            "shared_ngrams": 3858
+          },
+          "両京新記": {
+            "tang_covered": 0.0243,
+            "source_covered": 0.0617,
+            "shared_ngrams": 346
+          },
+          "類編長安志": {
+            "tang_covered": 0.0766,
+            "source_covered": 0.0113,
+            "shared_ngrams": 1090
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0025,
+            "source_covered": 0.0013,
+            "shared_ngrams": 36
+          }
+        },
+        "長安分(卷一〜四)": {
+          "長安志": {
+            "tang_covered": 0.349,
+            "source_covered": 0.04,
+            "shared_ngrams": 3769
+          },
+          "両京新記": {
+            "tang_covered": 0.0311,
+            "source_covered": 0.0599,
+            "shared_ngrams": 336
+          },
+          "類編長安志": {
+            "tang_covered": 0.0956,
+            "source_covered": 0.0107,
+            "shared_ngrams": 1033
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0031,
+            "source_covered": 0.0012,
+            "shared_ngrams": 34
+          }
+        },
+        "洛陽分(卷五)": {
+          "長安志": {
+            "tang_covered": 0.0859,
+            "source_covered": 0.0034,
+            "shared_ngrams": 325
+          },
+          "両京新記": {
+            "tang_covered": 0.009,
+            "source_covered": 0.0061,
+            "shared_ngrams": 34
+          },
+          "類編長安志": {
+            "tang_covered": 0.0402,
+            "source_covered": 0.0016,
+            "shared_ngrams": 152
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0026,
+            "source_covered": 0.0004,
+            "shared_ngrams": 10
+          }
+        }
+      },
+      "6": {
+        "全体": {
+          "長安志": {
+            "tang_covered": 0.1787,
+            "source_covered": 0.0271,
+            "shared_ngrams": 2832
+          },
+          "両京新記": {
+            "tang_covered": 0.0102,
+            "source_covered": 0.0274,
+            "shared_ngrams": 161
+          },
+          "類編長安志": {
+            "tang_covered": 0.0314,
+            "source_covered": 0.0048,
+            "shared_ngrams": 498
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 0
+          }
+        },
+        "長安分(卷一〜四)": {
+          "長安志": {
+            "tang_covered": 0.2363,
+            "source_covered": 0.027,
+            "shared_ngrams": 2819
+          },
+          "両京新記": {
+            "tang_covered": 0.0135,
+            "source_covered": 0.0274,
+            "shared_ngrams": 161
+          },
+          "類編長安志": {
+            "tang_covered": 0.041,
+            "source_covered": 0.0047,
+            "shared_ngrams": 489
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 0
+          }
+        },
+        "洛陽分(卷五)": {
+          "長安志": {
+            "tang_covered": 0.0175,
+            "source_covered": 0.0007,
+            "shared_ngrams": 70
+          },
+          "両京新記": {
+            "tang_covered": 0.0002,
+            "source_covered": 0.0002,
+            "shared_ngrams": 1
+          },
+          "類編長安志": {
+            "tang_covered": 0.0042,
+            "source_covered": 0.0002,
+            "shared_ngrams": 17
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 0
+          }
+        }
+      },
+      "8": {
+        "全体": {
+          "長安志": {
+            "tang_covered": 0.1248,
+            "source_covered": 0.019,
+            "shared_ngrams": 2035
+          },
+          "両京新記": {
+            "tang_covered": 0.0037,
+            "source_covered": 0.0101,
+            "shared_ngrams": 60
+          },
+          "類編長安志": {
+            "tang_covered": 0.0179,
+            "source_covered": 0.0028,
+            "shared_ngrams": 292
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 0
+          }
+        },
+        "長安分(卷一〜四)": {
+          "長安志": {
+            "tang_covered": 0.1661,
+            "source_covered": 0.0189,
+            "shared_ngrams": 2033
+          },
+          "両京新記": {
+            "tang_covered": 0.0049,
+            "source_covered": 0.0101,
+            "shared_ngrams": 60
+          },
+          "類編長安志": {
+            "tang_covered": 0.0238,
+            "source_covered": 0.0027,
+            "shared_ngrams": 291
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 0
+          }
+        },
+        "洛陽分(卷五)": {
+          "長安志": {
+            "tang_covered": 0.0056,
+            "source_covered": 0.0002,
+            "shared_ngrams": 23
+          },
+          "両京新記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 0
+          },
+          "類編長安志": {
+            "tang_covered": 0.0002,
+            "source_covered": 0.0,
+            "shared_ngrams": 1
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 0
+          }
+        }
+      },
+      "10": {
+        "全体": {
+          "長安志": {
+            "tang_covered": 0.0923,
+            "source_covered": 0.0141,
+            "shared_ngrams": 1521
+          },
+          "両京新記": {
+            "tang_covered": 0.0009,
+            "source_covered": 0.0025,
+            "shared_ngrams": 15
+          },
+          "類編長安志": {
+            "tang_covered": 0.0119,
+            "source_covered": 0.0018,
+            "shared_ngrams": 196
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 0
+          }
+        },
+        "長安分(卷一〜四)": {
+          "長安志": {
+            "tang_covered": 0.123,
+            "source_covered": 0.0141,
+            "shared_ngrams": 1520
+          },
+          "両京新記": {
+            "tang_covered": 0.0012,
+            "source_covered": 0.0025,
+            "shared_ngrams": 15
+          },
+          "類編長安志": {
+            "tang_covered": 0.0159,
+            "source_covered": 0.0018,
+            "shared_ngrams": 196
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 0
+          }
+        },
+        "洛陽分(卷五)": {
+          "長安志": {
+            "tang_covered": 0.0017,
+            "source_covered": 0.0001,
+            "shared_ngrams": 7
+          },
+          "両京新記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 0
+          },
+          "類編長安志": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 0
+          },
+          "洛陽伽藍記": {
+            "tang_covered": 0.0,
+            "source_covered": 0.0,
+            "shared_ngrams": 0
+          }
+        }
+      }
+    }
+  },
+  "per_volume_B1_n8": {
+    "卷一": {
+      "長安志": {
+        "tang_covered": 0.0973,
+        "source_covered": 0.0159,
+        "shared_ngrams": 1710
+      },
+      "両京新記": {
+        "tang_covered": 0.0,
+        "source_covered": 0.0,
+        "shared_ngrams": 0
+      },
+      "類編長安志": {
+        "tang_covered": 0.0158,
+        "source_covered": 0.0026,
+        "shared_ngrams": 277
+      },
+      "洛陽伽藍記": {
+        "tang_covered": 0.0,
+        "source_covered": 0.0,
+        "shared_ngrams": 0
+      }
+    },
+    "卷二": {
+      "長安志": {
+        "tang_covered": 0.2283,
+        "source_covered": 0.0176,
+        "shared_ngrams": 1894
+      },
+      "両京新記": {
+        "tang_covered": 0.0,
+        "source_covered": 0.0,
+        "shared_ngrams": 0
+      },
+      "類編長安志": {
+        "tang_covered": 0.0867,
+        "source_covered": 0.0068,
+        "shared_ngrams": 719
+      },
+      "洛陽伽藍記": {
+        "tang_covered": 0.0,
+        "source_covered": 0.0,
+        "shared_ngrams": 0
+      }
+    },
+    "卷三": {
+      "長安志": {
+        "tang_covered": 0.1745,
+        "source_covered": 0.0413,
+        "shared_ngrams": 4437
+      },
+      "両京新記": {
+        "tang_covered": 0.0001,
+        "source_covered": 0.0005,
+        "shared_ngrams": 3
+      },
+      "類編長安志": {
+        "tang_covered": 0.0686,
+        "source_covered": 0.0165,
+        "shared_ngrams": 1743
+      },
+      "洛陽伽藍記": {
+        "tang_covered": 0.0,
+        "source_covered": 0.0,
+        "shared_ngrams": 0
+      }
+    },
+    "卷四": {
+      "長安志": {
+        "tang_covered": 0.2159,
+        "source_covered": 0.0388,
+        "shared_ngrams": 4163
+      },
+      "両京新記": {
+        "tang_covered": 0.0468,
+        "source_covered": 0.1526,
+        "shared_ngrams": 903
+      },
+      "類編長安志": {
+        "tang_covered": 0.0524,
+        "source_covered": 0.0095,
+        "shared_ngrams": 1010
+      },
+      "洛陽伽藍記": {
+        "tang_covered": 0.0,
+        "source_covered": 0.0,
+        "shared_ngrams": 0
+      }
+    },
+    "卷五": {
+      "長安志": {
+        "tang_covered": 0.0025,
+        "source_covered": 0.0005,
+        "shared_ngrams": 56
+      },
+      "両京新記": {
+        "tang_covered": 0.0,
+        "source_covered": 0.0,
+        "shared_ngrams": 0
+      },
+      "類編長安志": {
+        "tang_covered": 0.0009,
+        "source_covered": 0.0002,
+        "shared_ngrams": 20
+      },
+      "洛陽伽藍記": {
+        "tang_covered": 0.0,
+        "source_covered": 0.0,
+        "shared_ngrams": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+
+# バックアップ
+_backup/
+*.bak
+
+# ローカル環境・認証情報（絶対にコミットしない）
+.env
+.env.*
+_ftpinfo.py
+ftp_config.local.*
