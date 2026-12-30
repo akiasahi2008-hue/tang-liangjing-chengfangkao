@@ -1,0 +1,4735 @@
+{
+  "title": "唐兩京城坊考 抽出（卷二）",
+  "volume": "卷二",
+  "total": 212,
+  "counts": {
+    "坊": 18,
+    "寺観": 26,
+    "邸宅官署": 131,
+    "人物": 10,
+    "用語": 27
+  },
+  "items": [
+    {
+      "id": "E0001",
+      "category": "坊",
+      "name": "興道坊",
+      "reading": "",
+      "description": "萬年縣所領朱雀門街之東，從北第一興道坊。",
+      "refs": [
+        "L0752"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "fang-001",
+        "name": "興道坊",
+        "status": "対応",
+        "confidence": "高",
+        "note": "坊名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0002",
+      "category": "坊",
+      "name": "開化坊",
+      "reading": "",
+      "description": "次南開化坊。",
+      "refs": [
+        "L0763"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "fang-002",
+        "name": "開化坊",
+        "status": "対応",
+        "confidence": "高",
+        "note": "坊名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0003",
+      "category": "坊",
+      "name": "安仁坊",
+      "reading": "",
+      "description": "次南安仁坊。",
+      "refs": [
+        "L0780"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "fang-003",
+        "name": "安仁坊",
+        "status": "対応",
+        "confidence": "高",
+        "note": "坊名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0004",
+      "category": "坊",
+      "name": "光福坊",
+      "reading": "",
+      "description": "次南光福坊。",
+      "refs": [
+        "L0801"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "fang-004",
+        "name": "光福坊",
+        "status": "対応",
+        "confidence": "高",
+        "note": "坊名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0005",
+      "category": "坊",
+      "name": "靖善坊",
+      "reading": "",
+      "description": "次南靖善坊。",
+      "refs": [
+        "L0821"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "fang-005",
+        "name": "靖善坊",
+        "status": "対応",
+        "confidence": "高",
+        "note": "坊名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0006",
+      "category": "坊",
+      "name": "蘭陵坊",
+      "reading": "",
+      "description": "次南蘭陵坊。",
+      "refs": [
+        "L0826"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "fang-006",
+        "name": "蘭陵坊",
+        "status": "対応",
+        "confidence": "高",
+        "note": "坊名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0007",
+      "category": "坊",
+      "name": "開明坊",
+      "reading": "",
+      "description": "次南開明坊。",
+      "refs": [
+        "L0835"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "fang-007",
+        "name": "開明坊",
+        "status": "対応",
+        "confidence": "高",
+        "note": "坊名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0008",
+      "category": "坊",
+      "name": "保寧坊",
+      "reading": "",
+      "description": "次南保寧坊。",
+      "refs": [
+        "L0838"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "fang-008",
+        "name": "保寜坊",
+        "status": "対応",
+        "confidence": "高",
+        "note": "坊名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0009",
+      "category": "坊",
+      "name": "安義坊",
+      "reading": "",
+      "description": "次南安義坊。",
+      "refs": [
+        "L0841"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "fang-009",
+        "name": "安義坊",
+        "status": "対応",
+        "confidence": "高",
+        "note": "坊名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0010",
+      "category": "坊",
+      "name": "務本坊",
+      "reading": "",
+      "description": "街東從北第一務本坊。",
+      "refs": [
+        "L0848"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "fang-010",
+        "name": "務本坊",
+        "status": "対応",
+        "confidence": "高",
+        "note": "坊名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0011",
+      "category": "坊",
+      "name": "崇義坊",
+      "reading": "",
+      "description": "次南崇義坊。",
+      "refs": [
+        "L0870"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "fang-011",
+        "name": "崇義坊",
+        "status": "対応",
+        "confidence": "高",
+        "note": "坊名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0012",
+      "category": "坊",
+      "name": "長興坊",
+      "reading": "",
+      "description": "次南長興坊。",
+      "refs": [
+        "L0892"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "fang-012",
+        "name": "長興坊",
+        "status": "対応",
+        "confidence": "高",
+        "note": "坊名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0013",
+      "category": "坊",
+      "name": "永樂坊",
+      "reading": "",
+      "description": "次南永樂坊。",
+      "refs": [
+        "L0931"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "fang-013",
+        "name": "永樂坊",
+        "status": "対応",
+        "confidence": "高",
+        "note": "坊名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0014",
+      "category": "坊",
+      "name": "靖安坊",
+      "reading": "",
+      "description": "次南靖安坊。",
+      "refs": [
+        "L0963"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "fang-014",
+        "name": "靖安坊",
+        "status": "対応",
+        "confidence": "高",
+        "note": "坊名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0015",
+      "category": "坊",
+      "name": "安善坊",
+      "reading": "",
+      "description": "次南安善坊。",
+      "refs": [
+        "L0993"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "fang-015",
+        "name": "安善坊",
+        "status": "対応",
+        "confidence": "高",
+        "note": "坊名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0016",
+      "category": "坊",
+      "name": "大業坊",
+      "reading": "",
+      "description": "次南大業坊。",
+      "refs": [
+        "L0996"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "fang-016",
+        "name": "大業坊",
+        "status": "対応",
+        "confidence": "高",
+        "note": "坊名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0017",
+      "category": "坊",
+      "name": "昌樂坊",
+      "reading": "",
+      "description": "次南昌樂坊。",
+      "refs": [
+        "L1001"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "fang-017",
+        "name": "昌樂坊",
+        "status": "対応",
+        "confidence": "高",
+        "note": "坊名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0018",
+      "category": "坊",
+      "name": "安德坊",
+      "reading": "",
+      "description": "次南安德坊。",
+      "refs": [
+        "L1008"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "fang-018",
+        "name": "安徳坊",
+        "status": "対応",
+        "confidence": "高",
+        "note": "坊名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0019",
+      "category": "邸宅官署",
+      "name": "東啟夏門",
+      "reading": "",
+      "description": "東啟夏門，",
+      "refs": [
+        "L0724"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0020",
+      "category": "邸宅官署",
+      "name": "西安化門",
+      "reading": "",
+      "description": "西安化門。東面三門：北通化門，",
+      "refs": [
+        "L0726"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0021",
+      "category": "邸宅官署",
+      "name": "中春明門",
+      "reading": "",
+      "description": "中春明門，",
+      "refs": [
+        "L0728"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0022",
+      "category": "邸宅官署",
+      "name": "南延興門",
+      "reading": "",
+      "description": "南延興門。",
+      "refs": [
+        "L0730"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0023",
+      "category": "邸宅官署",
+      "name": "中金光門",
+      "reading": "",
+      "description": "中金光門，",
+      "refs": [
+        "L0734"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0024",
+      "category": "邸宅官署",
+      "name": "南廷平門",
+      "reading": "",
+      "description": "南廷平門。",
+      "refs": [
+        "L0736"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0025",
+      "category": "邸宅官署",
+      "name": "中景曜門",
+      "reading": "",
+      "description": "北面即禁苑之南面也，三門皆當宮城西。中景曜門，東芳林門，",
+      "refs": [
+        "L0738"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0026",
+      "category": "邸宅官署",
+      "name": "東芳林門",
+      "reading": "",
+      "description": "北面即禁苑之南面也，三門皆當宮城西。中景曜門，東芳林門，",
+      "refs": [
+        "L0738"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0027",
+      "category": "邸宅官署",
+      "name": "西光化門",
+      "reading": "",
+      "description": "西光化門。",
+      "refs": [
+        "L0740"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0028",
+      "category": "寺観",
+      "name": "所治寺觀",
+      "reading": "",
+      "description": "有京兆府萬年、長安二縣，所治寺觀、邸第、編戶錯居焉。",
+      "refs": [
+        "L0745"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0029",
+      "category": "邸宅官署",
+      "name": "當皇城南面朱雀門",
+      "reading": "",
+      "description": "當皇城南面朱雀門，有南北大街曰朱雀門街，東西廣百步。",
+      "refs": [
+        "L0747"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0030",
+      "category": "寺観",
+      "name": "至德女冠觀",
+      "reading": "",
+      "description": "西南隅，至德女冠觀。",
+      "refs": [
+        "L0754"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0123",
+        "name": "至徳女冠觀",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0031",
+      "category": "邸宅官署",
+      "name": "太平公主宅",
+      "reading": "",
+      "description": "太平公主宅。",
+      "refs": [
+        "L0756"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0124",
+        "name": "太平公主宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0032",
+      "category": "人物",
+      "name": "太平",
+      "reading": "",
+      "description": "太平公主宅。",
+      "refs": [
+        "L0756"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "条目の宅・家廟名から抽出（推定を含む）",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0033",
+      "category": "邸宅官署",
+      "name": "吏人宅",
+      "reading": "",
+      "description": "吏人宅。",
+      "refs": [
+        "L0758"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0034",
+      "category": "寺観",
+      "name": "大薦福寺",
+      "reading": "",
+      "description": "半以南，大薦福寺。",
+      "refs": [
+        "L0764",
+        "L0766"
+      ],
+      "source_layers": [
+        "徐松原文",
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0125",
+        "name": "大薦福寺",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0035",
+      "category": "寺観",
+      "name": "法壽尼寺",
+      "reading": "",
+      "description": "西門之北，法壽尼寺。",
+      "refs": [
+        "L0768"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0126",
+        "name": "法壽尼寺",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0036",
+      "category": "邸宅官署",
+      "name": "太傅蓋文達宅",
+      "reading": "",
+      "description": "太傅蓋文達宅。",
+      "refs": [
+        "L0770"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0037",
+      "category": "邸宅官署",
+      "name": "右武衛將軍柳嘉泰宅",
+      "reading": "",
+      "description": "右武衛將軍柳嘉泰宅。",
+      "refs": [
+        "L0772"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0038",
+      "category": "邸宅官署",
+      "name": "國子祭酒韓洄宅",
+      "reading": "",
+      "description": "國子祭酒韓洄宅。尚書左僕射令狐楚宅。",
+      "refs": [
+        "L0774"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0127",
+        "name": "國子祭酒韓洄宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0039",
+      "category": "邸宅官署",
+      "name": "尚書左僕射令狐楚宅",
+      "reading": "",
+      "description": "國子祭酒韓洄宅。尚書左僕射令狐楚宅。",
+      "refs": [
+        "L0774"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0128",
+        "name": "尚書左僕射令狐楚宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0040",
+      "category": "邸宅官署",
+      "name": "戶部尚書馬總宅",
+      "reading": "",
+      "description": "戶部尚書馬總宅。河東節度使、兼侍中李光顏宅，",
+      "refs": [
+        "L0776"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0041",
+      "category": "邸宅官署",
+      "name": "兼侍中李光顏宅",
+      "reading": "",
+      "description": "戶部尚書馬總宅。河東節度使、兼侍中李光顏宅，",
+      "refs": [
+        "L0776"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0042",
+      "category": "邸宅官署",
+      "name": "魏國公崔允宅",
+      "reading": "",
+      "description": "開府儀同三司、守司空、魏國公崔允宅。",
+      "refs": [
+        "L0778"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0043",
+      "category": "邸宅官署",
+      "name": "薦福寺浮圖院",
+      "reading": "",
+      "description": "西北隅，薦福寺浮圖院。",
+      "refs": [
+        "L0782"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0133",
+        "name": "薦福寺浮圖院",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0044",
+      "category": "邸宅官署",
+      "name": "贈尚書左僕射劉延景宅",
+      "reading": "",
+      "description": "東南隅，贈尚書左僕射劉延景宅。坊西南，汝州刺史王昕宅。",
+      "refs": [
+        "L0784"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0134",
+        "name": "贈尚書左僕射劉延景宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0045",
+      "category": "邸宅官署",
+      "name": "汝州刺史王昕宅",
+      "reading": "",
+      "description": "東南隅，贈尚書左僕射劉延景宅。坊西南，汝州刺史王昕宅。",
+      "refs": [
+        "L0784"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0135",
+        "name": "汝州刺史王昕宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0046",
+      "category": "邸宅官署",
+      "name": "萬春公主宅",
+      "reading": "",
+      "description": "萬春公主宅。",
+      "refs": [
+        "L0786"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0136",
+        "name": "萬春公主宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0047",
+      "category": "人物",
+      "name": "萬春",
+      "reading": "",
+      "description": "萬春公主宅。",
+      "refs": [
+        "L0786"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "条目の宅・家廟名から抽出（推定を含む）",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0048",
+      "category": "邸宅官署",
+      "name": "兼殿中監章仇兼瓊宅",
+      "reading": "",
+      "description": "戶部尚書、兼殿中監章仇兼瓊宅。前中書侍郎、同中書門下平章事元載宅。",
+      "refs": [
+        "L0788"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0049",
+      "category": "邸宅官署",
+      "name": "同中書門下平章事元載宅",
+      "reading": "",
+      "description": "戶部尚書、兼殿中監章仇兼瓊宅。前中書侍郎、同中書門下平章事元載宅。",
+      "refs": [
+        "L0788"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0050",
+      "category": "邸宅官署",
+      "name": "上谷郡王張孝忠宅",
+      "reading": "",
+      "description": "義成軍節度使、同中書門下平章事、上谷郡王張孝忠宅。",
+      "refs": [
+        "L0791"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0051",
+      "category": "邸宅官署",
+      "name": "太子右庶子崔造宅",
+      "reading": "",
+      "description": "太子右庶子崔造宅。",
+      "refs": [
+        "L0793"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0140",
+        "name": "太子右庶子崔造宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0052",
+      "category": "邸宅官署",
+      "name": "武昌軍節度使元稹宅",
+      "reading": "",
+      "description": "武昌軍節度使元稹宅。",
+      "refs": [
+        "L0797",
+        "L0983"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0053",
+      "category": "邸宅官署",
+      "name": "岐國公杜佑宅",
+      "reading": "",
+      "description": "太保致仕、岐國公杜佑宅。",
+      "refs": [
+        "L0799"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0054",
+      "category": "寺観",
+      "name": "舊有永壽公主廟",
+      "reading": "",
+      "description": "坊東南隅，舊有永壽公主廟。",
+      "refs": [
+        "L0803"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0055",
+      "category": "邸宅官署",
+      "name": "驪州流人竇參宅",
+      "reading": "",
+      "description": "驪州流人竇參宅。",
+      "refs": [
+        "L0805"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0056",
+      "category": "邸宅官署",
+      "name": "魏國公賈耽宅",
+      "reading": "",
+      "description": "檢校司空、尚書左僕射、同中書門下平章事、魏國公賈耽宅。",
+      "refs": [
+        "L0807"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0057",
+      "category": "邸宅官署",
+      "name": "翰林學士李必宅",
+      "reading": "",
+      "description": "翰林學士李必宅。",
+      "refs": [
+        "L0809"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0058",
+      "category": "邸宅官署",
+      "name": "南充郡王伊慎宅",
+      "reading": "",
+      "description": "右衛上將軍、南充郡王伊慎宅。",
+      "refs": [
+        "L0811"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0059",
+      "category": "邸宅官署",
+      "name": "太子賓客劉禹錫宅",
+      "reading": "",
+      "description": "太子賓客劉禹錫宅。",
+      "refs": [
+        "L0813"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0060",
+      "category": "邸宅官署",
+      "name": "同平章事權德輿宅",
+      "reading": "",
+      "description": "禮部尚書、同平章事權德輿宅。",
+      "refs": [
+        "L0815"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0061",
+      "category": "邸宅官署",
+      "name": "周皓宅",
+      "reading": "",
+      "description": "周皓宅。",
+      "refs": [
+        "L0817"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0062",
+      "category": "人物",
+      "name": "周皓",
+      "reading": "",
+      "description": "周皓宅。",
+      "refs": [
+        "L0817"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "条目の宅・家廟名から抽出（推定を含む）",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0063",
+      "category": "邸宅官署",
+      "name": "充山南西道節度使王起宅",
+      "reading": "",
+      "description": "興元尹、兼同平章事、充山南西道節度使王起宅。",
+      "refs": [
+        "L0819"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0064",
+      "category": "寺観",
+      "name": "大興善寺",
+      "reading": "",
+      "description": "大興善寺，盡一坊之地。",
+      "refs": [
+        "L0822"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0149",
+        "name": "大興善寺",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0065",
+      "category": "邸宅官署",
+      "name": "天官尚書韋待價宅",
+      "reading": "",
+      "description": "東南隅，天官尚書韋待價宅。宅西，工部尚書李珍宅。汝州魯山縣令皇甫枚宅。",
+      "refs": [
+        "L0827"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0066",
+      "category": "邸宅官署",
+      "name": "工部尚書李珍宅",
+      "reading": "",
+      "description": "東南隅，天官尚書韋待價宅。宅西，工部尚書李珍宅。汝州魯山縣令皇甫枚宅。",
+      "refs": [
+        "L0827"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0067",
+      "category": "邸宅官署",
+      "name": "汝州魯山縣令皇甫枚宅",
+      "reading": "",
+      "description": "東南隅，天官尚書韋待價宅。宅西，工部尚書李珍宅。汝州魯山縣令皇甫枚宅。",
+      "refs": [
+        "L0827"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0068",
+      "category": "寺観",
+      "name": "忠武軍節度使曲環家廟",
+      "reading": "",
+      "description": "忠武軍節度使曲環家廟。太子賓客、燕國公于頓家廟。",
+      "refs": [
+        "L0829"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0152",
+        "name": "忠武軍節度使曲環家廟",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0069",
+      "category": "寺観",
+      "name": "燕國公于頓家廟",
+      "reading": "",
+      "description": "忠武軍節度使曲環家廟。太子賓客、燕國公于頓家廟。",
+      "refs": [
+        "L0829"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0070",
+      "category": "邸宅官署",
+      "name": "李舍人宅",
+      "reading": "",
+      "description": "李舍人宅。",
+      "refs": [
+        "L0831"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0071",
+      "category": "邸宅官署",
+      "name": "蕭氏池臺",
+      "reading": "",
+      "description": "蕭氏池臺。",
+      "refs": [
+        "L0833"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0072",
+      "category": "寺観",
+      "name": "光明寺",
+      "reading": "",
+      "description": "光明寺。",
+      "refs": [
+        "L0837"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0154",
+        "name": "光明寺",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0073",
+      "category": "寺観",
+      "name": "吳天觀",
+      "reading": "",
+      "description": "吳天觀，盡一坊之地。",
+      "refs": [
+        "L0839"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0074",
+      "category": "寺観",
+      "name": "貞順武皇后廟",
+      "reading": "",
+      "description": "貞順武皇后廟。",
+      "refs": [
+        "L0843"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0156",
+        "name": "貞順武皇后廟",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0075",
+      "category": "邸宅官署",
+      "name": "領國子監",
+      "reading": "",
+      "description": "領國子監、太學、四門、律、書、算六學。",
+      "refs": [
+        "L0852"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0076",
+      "category": "寺観",
+      "name": "先天觀",
+      "reading": "",
+      "description": "坊內南街之北，先天觀。",
+      "refs": [
+        "L0854",
+        "L0855"
+      ],
+      "source_layers": [
+        "徐松原文",
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0158",
+        "name": "先天觀",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0077",
+      "category": "邸宅官署",
+      "name": "歸誠郡王程懷直宅",
+      "reading": "",
+      "description": "左龍武軍統軍、歸誠郡王程懷直宅。",
+      "refs": [
+        "L0856"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0078",
+      "category": "邸宅官署",
+      "name": "延德郡王張茂昭宅",
+      "reading": "",
+      "description": "河中節度使、兼中書令、延德郡王張茂昭宅。",
+      "refs": [
+        "L0858"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0079",
+      "category": "邸宅官署",
+      "name": "左散騎常侍於德晦宅",
+      "reading": "",
+      "description": "左散騎常侍於德晦宅。嶺南節度判官宗羲仲宅。",
+      "refs": [
+        "L0860"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0161",
+        "name": "左散騎常侍于德晦宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0080",
+      "category": "邸宅官署",
+      "name": "嶺南節度判官宗羲仲宅",
+      "reading": "",
+      "description": "左散騎常侍於德晦宅。嶺南節度判官宗羲仲宅。",
+      "refs": [
+        "L0860"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0081",
+      "category": "邸宅官署",
+      "name": "同中書門下平章事盧鈞宅",
+      "reading": "",
+      "description": "檢校司徒、同中書門下平章事盧鈞宅。",
+      "refs": [
+        "L0862"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0082",
+      "category": "邸宅官署",
+      "name": "齊州進奏院",
+      "reading": "",
+      "description": "西川、齊州進奏院。",
+      "refs": [
+        "L0864"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0083",
+      "category": "邸宅官署",
+      "name": "鹽焰常平院",
+      "reading": "",
+      "description": "鹽焰常平院。",
+      "refs": [
+        "L0872"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0084",
+      "category": "邸宅官署",
+      "name": "西合祭酒蕭勝宅",
+      "reading": "",
+      "description": "蜀王、西合祭酒蕭勝宅。",
+      "refs": [
+        "L0877"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0085",
+      "category": "邸宅官署",
+      "name": "秘書監馬懷素宅",
+      "reading": "",
+      "description": "南街之北，博陵鄖王崔元����宅。宅西，秘書監馬懷素宅。刑部尚書韋堅宅。贈太尉段秀實宅。",
+      "refs": [
+        "L0881"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0167",
+        "name": "祕書監馬懐素宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0086",
+      "category": "邸宅官署",
+      "name": "刑部尚書韋堅宅",
+      "reading": "",
+      "description": "南街之北，博陵鄖王崔元����宅。宅西，秘書監馬懷素宅。刑部尚書韋堅宅。贈太尉段秀實宅。",
+      "refs": [
+        "L0881"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0087",
+      "category": "邸宅官署",
+      "name": "贈太尉段秀實宅",
+      "reading": "",
+      "description": "南街之北，博陵鄖王崔元����宅。宅西，秘書監馬懷素宅。刑部尚書韋堅宅。贈太尉段秀實宅。",
+      "refs": [
+        "L0881"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0169",
+        "name": "贈太尉段秀實宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0088",
+      "category": "邸宅官署",
+      "name": "尚圭曰左僕射寶易直宅",
+      "reading": "",
+      "description": "尚圭曰左僕射寶易直宅。",
+      "refs": [
+        "L0883"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0089",
+      "category": "邸宅官署",
+      "name": "劍南東川節度使王承業宅",
+      "reading": "",
+      "description": "劍南東川節度使王承業宅。",
+      "refs": [
+        "L0885"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0172",
+        "name": "劔南東川節度使王承業宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0090",
+      "category": "邸宅官署",
+      "name": "太常寺協律即李賀宅",
+      "reading": "",
+      "description": "太常寺協律即李賀宅。",
+      "refs": [
+        "L0887"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0091",
+      "category": "邸宅官署",
+      "name": "前進士司空圖宅",
+      "reading": "",
+      "description": "前進士司空圖宅。",
+      "refs": [
+        "L0889"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0092",
+      "category": "邸宅官署",
+      "name": "易定進奏院",
+      "reading": "",
+      "description": "興元、鄜坊、易定進奏院。",
+      "refs": [
+        "L0891"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0093",
+      "category": "邸宅官署",
+      "name": "禮賓院",
+      "reading": "",
+      "description": "禮賓院。",
+      "refs": [
+        "L0895"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0094",
+      "category": "寺観",
+      "name": "乾元觀",
+      "reading": "",
+      "description": "乾元觀。",
+      "refs": [
+        "L0897",
+        "L0898"
+      ],
+      "source_layers": [
+        "徐松原文",
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0179",
+        "name": "乾元觀",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0095",
+      "category": "邸宅官署",
+      "name": "左領軍府大將軍房仁裕宅",
+      "reading": "",
+      "description": "左領軍府大將軍房仁裕宅。",
+      "refs": [
+        "L0899"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0096",
+      "category": "邸宅官署",
+      "name": "駙馬都尉楊師道宅",
+      "reading": "",
+      "description": "東北隅，侍中、駙馬都尉楊師道宅。",
+      "refs": [
+        "L0901"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0097",
+      "category": "邸宅官署",
+      "name": "中書令張嘉貞宅",
+      "reading": "",
+      "description": "坊內橫街之南，中書令張嘉貞宅。",
+      "refs": [
+        "L0903"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0175",
+        "name": "中書令張嘉貞宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0098",
+      "category": "邸宅官署",
+      "name": "太子賓客元行沖宅",
+      "reading": "",
+      "description": "宅西，太子賓客元行沖宅。次北隔街，禮部尚書致仕王邱宅。紀國大長公主宅。",
+      "refs": [
+        "L0905"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0099",
+      "category": "邸宅官署",
+      "name": "禮部尚書致仕王邱宅",
+      "reading": "",
+      "description": "宅西，太子賓客元行沖宅。次北隔街，禮部尚書致仕王邱宅。紀國大長公主宅。",
+      "refs": [
+        "L0905"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0177",
+        "name": "禮部尚書致仕王丘宅",
+        "status": "推定同定",
+        "confidence": "中",
+        "note": "要確認: 文字列類似度89%。OCR異同・別表記の可能性あり"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0100",
+      "category": "邸宅官署",
+      "name": "紀國大長公主宅",
+      "reading": "",
+      "description": "宅西，太子賓客元行沖宅。次北隔街，禮部尚書致仕王邱宅。紀國大長公主宅。",
+      "refs": [
+        "L0905"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0180",
+        "name": "紀國大長公主宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0101",
+      "category": "人物",
+      "name": "紀國大長",
+      "reading": "",
+      "description": "宅西，太子賓客元行沖宅。次北隔街，禮部尚書致仕王邱宅。紀國大長公主宅。",
+      "refs": [
+        "L0905"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "条目の宅・家廟名から抽出（推定を含む）",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0102",
+      "category": "邸宅官署",
+      "name": "漢陽大長從公主宅",
+      "reading": "",
+      "description": "漢陽大長從公主宅。",
+      "refs": [
+        "L0907"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0184",
+        "name": "漢陽大長公主宅",
+        "status": "推定同定",
+        "confidence": "中",
+        "note": "要確認: 文字列類似度93%。OCR異同・別表記の可能性あり"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0103",
+      "category": "人物",
+      "name": "陽大長從",
+      "reading": "",
+      "description": "漢陽大長從公主宅。",
+      "refs": [
+        "L0907"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "条目の宅・家廟名から抽出（推定を含む）",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0104",
+      "category": "邸宅官署",
+      "name": "駙馬都尉鄭顥宅",
+      "reading": "",
+      "description": "河南尹、駙馬都尉鄭顥宅。",
+      "refs": [
+        "L0909"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0105",
+      "category": "邸宅官署",
+      "name": "駙馬都尉于琮宅",
+      "reading": "",
+      "description": "同平章事、駙馬都尉于琮宅。",
+      "refs": [
+        "L0911"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0106",
+      "category": "邸宅官署",
+      "name": "晉昌郡王辛京呆宅",
+      "reading": "",
+      "description": "工部尚書致仕、晉昌郡王辛京呆宅。黃門侍郎、同中書門下平章事杜鴻漸宅。",
+      "refs": [
+        "L0913"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0107",
+      "category": "邸宅官署",
+      "name": "同中書門下平章事杜鴻漸宅",
+      "reading": "",
+      "description": "工部尚書致仕、晉昌郡王辛京呆宅。黃門侍郎、同中書門下平章事杜鴻漸宅。",
+      "refs": [
+        "L0913"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0108",
+      "category": "邸宅官署",
+      "name": "太子右庶子韋聿宅",
+      "reading": "",
+      "description": "太子右庶子韋聿宅。",
+      "refs": [
+        "L0915"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0183",
+        "name": "太子右庶子韋聿宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0109",
+      "category": "邸宅官署",
+      "name": "國子祭酒鄭伸宅",
+      "reading": "",
+      "description": "國子祭酒鄭伸宅。",
+      "refs": [
+        "L0917"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0185",
+        "name": "國子祭酒鄭伸宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0110",
+      "category": "邸宅官署",
+      "name": "禮部侍即裴士淹宅",
+      "reading": "",
+      "description": "禮部侍即裴士淹宅。",
+      "refs": [
+        "L0919"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0111",
+      "category": "邸宅官署",
+      "name": "同中書門下平章事路隨宅",
+      "reading": "",
+      "description": "鎮海軍節度使、同中書門下平章事路隨宅。河南節度使王宅。",
+      "refs": [
+        "L0921"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0112",
+      "category": "邸宅官署",
+      "name": "河南節度使王宅",
+      "reading": "",
+      "description": "鎮海軍節度使、同中書門下平章事路隨宅。河南節度使王宅。",
+      "refs": [
+        "L0921"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0113",
+      "category": "人物",
+      "name": "河南",
+      "reading": "",
+      "description": "鎮海軍節度使、同中書門下平章事路隨宅。河南節度使王宅。",
+      "refs": [
+        "L0921"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "条目の宅・家廟名から抽出（推定を含む）",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0114",
+      "category": "邸宅官署",
+      "name": "左神武統軍史憲忠宅",
+      "reading": "",
+      "description": "左神武統軍史憲忠宅。贈太原郡夫人王氏宅。",
+      "refs": [
+        "L0923"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0189",
+        "name": "左神武統軍史憲忠宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0115",
+      "category": "邸宅官署",
+      "name": "贈太原郡夫人王氏宅",
+      "reading": "",
+      "description": "左神武統軍史憲忠宅。贈太原郡夫人王氏宅。",
+      "refs": [
+        "L0923"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0116",
+      "category": "邸宅官署",
+      "name": "戶部尚書李亙宅",
+      "reading": "",
+      "description": "戶部尚書李亙宅。",
+      "refs": [
+        "L0925"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0117",
+      "category": "邸宅官署",
+      "name": "鎮州進奏院",
+      "reading": "",
+      "description": "鎮州進奏院。畢羅店。",
+      "refs": [
+        "L0927"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0192",
+        "name": "鎭州進奏院",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0118",
+      "category": "寺観",
+      "name": "清都觀",
+      "reading": "",
+      "description": "縣東，清都觀。",
+      "refs": [
+        "L0935"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0194",
+        "name": "清都觀",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0119",
+      "category": "寺観",
+      "name": "永壽寺",
+      "reading": "",
+      "description": "觀東，永壽寺。",
+      "refs": [
+        "L0937",
+        "L0938"
+      ],
+      "source_layers": [
+        "徐松原文",
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0195",
+        "name": "永壽寺",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0120",
+      "category": "寺観",
+      "name": "資敬尼寺",
+      "reading": "",
+      "description": "坊內橫街之北，資敬尼寺。",
+      "refs": [
+        "L0939"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0196",
+        "name": "資敬尼寺",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0121",
+      "category": "邸宅官署",
+      "name": "燕國公張說宅",
+      "reading": "",
+      "description": "東南隅，左丞相、燕國公張說宅。",
+      "refs": [
+        "L0941"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0534",
+        "name": "燕國公張説宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0122",
+      "category": "邸宅官署",
+      "name": "夏官尚書王璇宅",
+      "reading": "",
+      "description": "東門之南，夏官尚書王璇宅。兵部尚書、判戶部事王紹宅。",
+      "refs": [
+        "L0944"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0198",
+        "name": "夏官尚書王璿宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0123",
+      "category": "邸宅官署",
+      "name": "判戶部事王紹宅",
+      "reading": "",
+      "description": "東門之南，夏官尚書王璇宅。兵部尚書、判戶部事王紹宅。",
+      "refs": [
+        "L0944"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0124",
+      "category": "邸宅官署",
+      "name": "晉國公裴度宅",
+      "reading": "",
+      "description": "司徒、中書令、晉國公裴度宅。",
+      "refs": [
+        "L0946"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0125",
+      "category": "邸宅官署",
+      "name": "大理卿崔昇宅",
+      "reading": "",
+      "description": "大理卿崔昇宅。",
+      "refs": [
+        "L0948"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0126",
+      "category": "邸宅官署",
+      "name": "左監門街上將軍李思忠宅",
+      "reading": "",
+      "description": "左監門街上將軍李思忠宅。",
+      "refs": [
+        "L0950"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0201",
+        "name": "左監門衞上將軍李思忠宅",
+        "status": "推定同定",
+        "confidence": "中",
+        "note": "要確認: 文字列類似度91%。OCR異同・別表記の可能性あり"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0127",
+      "category": "邸宅官署",
+      "name": "同中書門下平章事蕭寅宅",
+      "reading": "",
+      "description": "尚書兵部侍郎、同中書門下平章事蕭寅宅。冀州刺史蘇遏宅。",
+      "refs": [
+        "L0952"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0128",
+      "category": "邸宅官署",
+      "name": "冀州刺史蘇遏宅",
+      "reading": "",
+      "description": "尚書兵部侍郎、同中書門下平章事蕭寅宅。冀州刺史蘇遏宅。",
+      "refs": [
+        "L0952"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0129",
+      "category": "邸宅官署",
+      "name": "前京兆尹楊憑別宅",
+      "reading": "",
+      "description": "前京兆尹楊憑別宅。詳下永寧里。侍中王珪家廟。",
+      "refs": [
+        "L0955"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0130",
+      "category": "寺観",
+      "name": "侍中王珪家廟",
+      "reading": "",
+      "description": "前京兆尹楊憑別宅。詳下永寧里。侍中王珪家廟。",
+      "refs": [
+        "L0955"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0131",
+      "category": "人物",
+      "name": "侍中王珪",
+      "reading": "",
+      "description": "前京兆尹楊憑別宅。詳下永寧里。侍中王珪家廟。",
+      "refs": [
+        "L0955"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "条目の宅・家廟名から抽出（推定を含む）",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0132",
+      "category": "邸宅官署",
+      "name": "趙嘏宅",
+      "reading": "",
+      "description": "趙嘏宅。",
+      "refs": [
+        "L0957"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0133",
+      "category": "人物",
+      "name": "趙嘏",
+      "reading": "",
+      "description": "趙嘏宅。",
+      "refs": [
+        "L0957"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "条目の宅・家廟名から抽出（推定を含む）",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0134",
+      "category": "邸宅官署",
+      "name": "崔生宅",
+      "reading": "",
+      "description": "崔生宅。",
+      "refs": [
+        "L0959"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0135",
+      "category": "人物",
+      "name": "崔生",
+      "reading": "",
+      "description": "崔生宅。",
+      "refs": [
+        "L0959"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "条目の宅・家廟名から抽出（推定を含む）",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0136",
+      "category": "寺観",
+      "name": "崇敬尼寺",
+      "reading": "",
+      "description": "西南隅，崇敬尼寺。",
+      "refs": [
+        "L0967",
+        "L0966"
+      ],
+      "source_layers": [
+        "徐松原文",
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0203",
+        "name": "崇敬尼寺",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0137",
+      "category": "邸宅官署",
+      "name": "咸宜公主宅",
+      "reading": "",
+      "description": "咸宜公主宅。",
+      "refs": [
+        "L0969"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0205",
+        "name": "咸宜公主宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0138",
+      "category": "人物",
+      "name": "咸宜",
+      "reading": "",
+      "description": "咸宜公主宅。",
+      "refs": [
+        "L0969"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "条目の宅・家廟名から抽出（推定を含む）",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0139",
+      "category": "邸宅官署",
+      "name": "太子賓客崔倫宅",
+      "reading": "",
+      "description": "太子賓客崔倫宅。殿中少監唐昭宅。",
+      "refs": [
+        "L0971"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0140",
+      "category": "邸宅官署",
+      "name": "殿中少監唐昭宅",
+      "reading": "",
+      "description": "太子賓客崔倫宅。殿中少監唐昭宅。",
+      "refs": [
+        "L0971"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0141",
+      "category": "邸宅官署",
+      "name": "同中書門下平章事武元衡宅",
+      "reading": "",
+      "description": "門下侍郎、同中書門下平章事武元衡宅。",
+      "refs": [
+        "L0973"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0142",
+      "category": "邸宅官署",
+      "name": "尚書吏部侍郎韓愈宅",
+      "reading": "",
+      "description": "尚書吏部侍郎韓愈宅。",
+      "refs": [
+        "L0975"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0209",
+        "name": "尚書吏部侍郎韓愈宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0143",
+      "category": "邸宅官署",
+      "name": "刑部侍郎劉伯芻宅",
+      "reading": "",
+      "description": "刑部侍郎劉伯芻宅。",
+      "refs": [
+        "L0977"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0210",
+        "name": "刑部侍郎劉伯芻宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0144",
+      "category": "邸宅官署",
+      "name": "郴州司馬李宗閔宅",
+      "reading": "",
+      "description": "郴州司馬李宗閔宅。",
+      "refs": [
+        "L0979"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0211",
+        "name": "郴州司馬李宗閔宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0145",
+      "category": "邸宅官署",
+      "name": "水部郎中張籍宅",
+      "reading": "",
+      "description": "水部郎中張籍宅。",
+      "refs": [
+        "L0981"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0146",
+      "category": "邸宅官署",
+      "name": "邠寧節度使程執恭宅",
+      "reading": "",
+      "description": "檢校司空、邠州刺史、邠寧節度使程執恭宅。",
+      "refs": [
+        "L0985"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0147",
+      "category": "邸宅官署",
+      "name": "給事中蕭直宅",
+      "reading": "",
+      "description": "給事中蕭直宅。",
+      "refs": [
+        "L0987"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0148",
+      "category": "寺観",
+      "name": "韓國貞穆公主廟",
+      "reading": "",
+      "description": "韓國貞穆公主廟。",
+      "refs": [
+        "L0989"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0149",
+      "category": "寺観",
+      "name": "太平女冠觀",
+      "reading": "",
+      "description": "東南隅，太平女冠觀，",
+      "refs": [
+        "L0998"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0213",
+        "name": "太平女冠觀",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0150",
+      "category": "寺観",
+      "name": "新昌觀",
+      "reading": "",
+      "description": "新昌觀。",
+      "refs": [
+        "L1000"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0215",
+        "name": "新昌觀",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0151",
+      "category": "邸宅官署",
+      "name": "行臺右僕射屈突通宅",
+      "reading": "",
+      "description": "行臺右僕射屈突通宅。",
+      "refs": [
+        "L1002"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0152",
+      "category": "寺観",
+      "name": "鄭國公魏徵家廟",
+      "reading": "",
+      "description": "太子太師、鄭國公魏徵家廟。",
+      "refs": [
+        "L1004"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0153",
+      "category": "寺観",
+      "name": "山南東道節度使蔣似家廟",
+      "reading": "",
+      "description": "山南東道節度使蔣似家廟。官園。",
+      "refs": [
+        "L1006"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0154",
+      "category": "邸宅官署",
+      "name": "右武衛將軍蘇方宅",
+      "reading": "",
+      "description": "右武衛將軍蘇方宅。術士桑道茂宅。",
+      "refs": [
+        "L1010"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": null,
+        "name": null,
+        "status": "未収録",
+        "confidence": "低",
+        "note": "長安志GISの施設700件に該当なし"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0155",
+      "category": "邸宅官署",
+      "name": "術士桑道茂宅",
+      "reading": "",
+      "description": "右武衛將軍蘇方宅。術士桑道茂宅。",
+      "refs": [
+        "L1010"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0221",
+        "name": "術士桑道茂宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "施設名の字形正規化後に完全一致"
+      },
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0156",
+      "category": "邸宅官署",
+      "name": "明徳門",
+      "reading": "",
+      "description": "南面三門：正中明德門，",
+      "refs": [
+        "L0722",
+        "L0748",
+        "L0842",
+        "L0893"
+      ],
+      "source_layers": [
+        "徐松原文",
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0113",
+        "name": "明徳門",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0157",
+      "category": "邸宅官署",
+      "name": "朱雀門",
+      "reading": "",
+      "description": "〈北當皇城朱雀門，南出抵終南山八十里。〉",
+      "refs": [
+        "L0723",
+        "L0747",
+        "L0748",
+        "L0752",
+        "L0845",
+        "L0846",
+        "L0893",
+        "L1011"
+      ],
+      "source_layers": [
+        "張穆校補",
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0064",
+        "name": "朱雀門",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0158",
+      "category": "邸宅官署",
+      "name": "啓夏門",
+      "reading": "",
+      "description": "東啟夏門，",
+      "refs": [
+        "L0724",
+        "L1009"
+      ],
+      "source_layers": [
+        "徐松原文",
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0114",
+        "name": "啓夏門",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0159",
+      "category": "邸宅官署",
+      "name": "安化門",
+      "reading": "",
+      "description": "西安化門。東面三門：北通化門，",
+      "refs": [
+        "L0726"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0115",
+        "name": "安化門",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0160",
+      "category": "邸宅官署",
+      "name": "通化門",
+      "reading": "",
+      "description": "西安化門。東面三門：北通化門，",
+      "refs": [
+        "L0726",
+        "L0727"
+      ],
+      "source_layers": [
+        "徐松原文",
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0116",
+        "name": "通化門",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0161",
+      "category": "邸宅官署",
+      "name": "春明門",
+      "reading": "",
+      "description": "中春明門，",
+      "refs": [
+        "L0728",
+        "L0824"
+      ],
+      "source_layers": [
+        "徐松原文",
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0117",
+        "name": "春明門",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0162",
+      "category": "邸宅官署",
+      "name": "延興門",
+      "reading": "",
+      "description": "南延興門。",
+      "refs": [
+        "L0730",
+        "L0731"
+      ],
+      "source_layers": [
+        "徐松原文",
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0118",
+        "name": "延興門",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0163",
+      "category": "邸宅官署",
+      "name": "開逺門",
+      "reading": "",
+      "description": "西面三門：北開遠門，",
+      "refs": [
+        "L0732",
+        "L0733"
+      ],
+      "source_layers": [
+        "徐松原文",
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0119",
+        "name": "開逺門",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0164",
+      "category": "邸宅官署",
+      "name": "金光門",
+      "reading": "",
+      "description": "中金光門，",
+      "refs": [
+        "L0734"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0120",
+        "name": "金光門",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0165",
+      "category": "邸宅官署",
+      "name": "光化門",
+      "reading": "",
+      "description": "西光化門。",
+      "refs": [
+        "L0740"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0122",
+        "name": "光化門",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0166",
+      "category": "邸宅官署",
+      "name": "景風門",
+      "reading": "",
+      "description": "〈《廣異記》：岐州佐史嘗因事至京，停興道里。《乾腰子》：隴西李僖伯，元和初調選，時上都興道里假居，早往崇仁里訪同選人。忽於興道東門北下曲馬前見一短女人服孝衣，約長三尺已來，咄咄似有所尤。如此兩日，稍稍人多，只在崇仁北街。居無何，僖伯自省門東出，及景風門，見廣衢中人鬧已萬萬，如東西",
+      "refs": [
+        "L0761"
+      ],
+      "source_layers": [
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0067",
+        "name": "景風門",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0167",
+      "category": "邸宅官署",
+      "name": "放生池",
+      "reading": "",
+      "description": "寺東院有放生池，周二百餘步，傳云即漢代洪池陂也。《名畫記》。薦福寺額，天后飛白書。寺內有吳道玄、張躁、畢宏畫。常東名《思恆律師志銘》：律師終於京大薦福寺。王維有《大薦福寺道光禪師塔鉻》，又有《薦福寺光師房花藥持序》。張又新《煎茶水記》云：與同年期於薦福寺，餘與李德垂先至，憩西廂元",
+      "refs": [
+        "L0766"
+      ],
+      "source_layers": [
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0314",
+        "name": "放生池",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0168",
+      "category": "寺観",
+      "name": "薦福寺浮圖院",
+      "reading": "",
+      "description": "西北隅，薦福寺浮圖院。",
+      "refs": [
+        "L0782"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0133",
+        "name": "薦福寺浮圖院",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0169",
+      "category": "邸宅官署",
+      "name": "永夀公主廟",
+      "reading": "",
+      "description": "坊東南隅，舊有永壽公主廟。",
+      "refs": [
+        "L0803",
+        "L0938"
+      ],
+      "source_layers": [
+        "徐松原文",
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0143",
+        "name": "永夀公主廟",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0170",
+      "category": "邸宅官署",
+      "name": "竇懐貞宅",
+      "reading": "",
+      "description": "〈公主，中宗第五女，降章鏃，早薨。景雲中廢廟，賜姜咬為鞠場。皎宅在廟北隔街，舊竇懷貞宅，懷貞誅後，賜皇后妹夫竇庭芳。〉",
+      "refs": [
+        "L0804"
+      ],
+      "source_layers": [
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0145",
+        "name": "竇懐貞宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0171",
+      "category": "寺観",
+      "name": "玉芝觀",
+      "reading": "",
+      "description": "〈《三水小牘》：咸通辛卯歲，皇甫元真來京師，寓於玉芝觀之上清院。皇甫枚時居蘭陵里第，日與相從。〉",
+      "refs": [
+        "L0828"
+      ],
+      "source_layers": [
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0592",
+        "name": "玉芝觀",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0172",
+      "category": "邸宅官署",
+      "name": "忠武軍節度使曲環家廟",
+      "reading": "",
+      "description": "忠武軍節度使曲環家廟。太子賓客、燕國公于頓家廟。",
+      "refs": [
+        "L0829"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0152",
+        "name": "忠武軍節度使曲環家廟",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0173",
+      "category": "邸宅官署",
+      "name": "貞順武皇后廟",
+      "reading": "",
+      "description": "貞順武皇后廟。",
+      "refs": [
+        "L0843"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0156",
+        "name": "貞順武皇后廟",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0174",
+      "category": "邸宅官署",
+      "name": "安上門",
+      "reading": "",
+      "description": "〈北當皇城南面之安上門。〉",
+      "refs": [
+        "L0847",
+        "L0853"
+      ],
+      "source_layers": [
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0065",
+        "name": "安上門",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0175",
+      "category": "邸宅官署",
+      "name": "國子監",
+      "reading": "",
+      "description": "〈監東開街若兩坊，街北抵皇城南，盡一坊之地。監中有孔於廟，貞觀四年立。按《開成石經》舊書在務本坊，蓋立於國子監也。〉",
+      "refs": [
+        "L0851",
+        "L0852",
+        "L0928"
+      ],
+      "source_layers": [
+        "張穆校補",
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0157",
+        "name": "國子監",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0176",
+      "category": "邸宅官署",
+      "name": "房玄齡宅",
+      "reading": "",
+      "description": "〈景龍三年，韋庶人立為翊聖女冠觀，景雲元年改景雲觀，天寶八載改焉龍興道士觀，至德三載改先天觀。本司空、梁國公房玄齡宅。杜光庭《歷代崇道記》：乾元二年，於務本坊先天觀聖祖院獲黑髭老君之像。〉",
+      "refs": [
+        "L0855"
+      ],
+      "source_layers": [
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0159",
+        "name": "房玄齡宅",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0177",
+      "category": "邸宅官署",
+      "name": "左金吾衞",
+      "reading": "",
+      "description": "〈《按《通鑒》，甘露之變，右神策軍獲左金吾衛大將軍韓約於崇義坊，析之。〉",
+      "refs": [
+        "L0871"
+      ],
+      "source_layers": [
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0228",
+        "name": "左金吾衞",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0178",
+      "category": "寺観",
+      "name": "招福寺",
+      "reading": "",
+      "description": "〈招福寺。乾封二年，睿宗在藩所建，奉隋正覺寺。寺南北門額並睿宗所題。《寺塔記》：正覺寺，園初毀之，以其地立第賜諸王，容宗在藩居之。乾封二年，移長寧公主佛堂於此，重建比寺。長安二年，內出等身金銅像一鋪並九部樂，南北兩門額，上與吱、薛二王親送至寺。彩乘象輿，羽衛四合，街中餘香數日不散",
+      "refs": [
+        "L0875"
+      ],
+      "source_layers": [
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0164",
+        "name": "招福寺",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0179",
+      "category": "邸宅官署",
+      "name": "太常寺",
+      "reading": "",
+      "description": "太常寺協律即李賀宅。",
+      "refs": [
+        "L0887"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0092",
+        "name": "太常寺",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0180",
+      "category": "邸宅官署",
+      "name": "禮會院",
+      "reading": "",
+      "description": "〈院在坊之北街，元和九年六月置。按院即禮會院，自崇仁坊移此。敬宗初又廢，以賜教場。〉",
+      "refs": [
+        "L0896"
+      ],
+      "source_layers": [
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0240",
+        "name": "禮會院",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0181",
+      "category": "邸宅官署",
+      "name": "廢明堂縣廨",
+      "reading": "",
+      "description": "西南隅，廢明堂縣廨。",
+      "refs": [
+        "L0933"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0193",
+        "name": "廢明堂縣廨",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0182",
+      "category": "邸宅官署",
+      "name": "掖庭",
+      "reading": "",
+      "description": "〈隋開皇三年，大保、薛國公長孫覽為其父立。按《舊書元載傳》：裁得罪，其女資敬寺尼真一收入掖庭。又《韓諶環傳》：李廣弘者，落發為僧，舍於資敬寺尼智因之室，以酒食結殿前射生將韓欽緒等，同諜為逆。〉",
+      "refs": [
+        "L0940"
+      ],
+      "source_layers": [
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0037",
+        "name": "掖庭",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0183",
+      "category": "邸宅官署",
+      "name": "左監門衞",
+      "reading": "",
+      "description": "〈武宗會昌三年，嗢沒斯內屬，賜李姓，名恩忠，命為左監門衛上將軍，兼撫王傳，賜第永樂坊。〉",
+      "refs": [
+        "L0951"
+      ],
+      "source_layers": [
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0075",
+        "name": "左監門衞",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0184",
+      "category": "邸宅官署",
+      "name": "樂府",
+      "reading": "",
+      "description": "樂府。",
+      "refs": [
+        "L0965"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": {
+        "id": "place-0204",
+        "name": "樂府",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0185",
+      "category": "邸宅官署",
+      "name": "官園",
+      "reading": "",
+      "description": "山南東道節度使蔣似家廟。官園。",
+      "refs": [
+        "L1006",
+        "L1007"
+      ],
+      "source_layers": [
+        "徐松原文",
+        "張穆校補"
+      ],
+      "gis": {
+        "id": "place-0219",
+        "name": "官園",
+        "status": "対応",
+        "confidence": "高",
+        "note": "既存GIS施設名と完全一致（注を含む言及）"
+      },
+      "note": "GIS施設名の出現",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0186",
+      "category": "用語",
+      "name": "西京",
+      "reading": "",
+      "description": "○西京",
+      "refs": [
+        "L0712",
+        "L0721"
+      ],
+      "source_layers": [
+        "徐松原文",
+        "張穆校補"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0187",
+      "category": "用語",
+      "name": "外郭城",
+      "reading": "",
+      "description": "△外郭城",
+      "refs": [
+        "L0713",
+        "L0714"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0188",
+      "category": "用語",
+      "name": "里",
+      "reading": "",
+      "description": "外郭城，隋曰大興城，唐曰長安城，亦曰京師城。前直子午谷，後枕龍首山，左臨灞岸，右抵澧水。東西一十八里一百一十五步，",
+      "refs": [
+        "L0714",
+        "L0716",
+        "L0718",
+        "L0723",
+        "L0725",
+        "L0727",
+        "L0733",
+        "L0743",
+        "L0748",
+        "L0759",
+        "L0761",
+        "L0771",
+        "L0773",
+        "L0775",
+        "L0777",
+        "L0789",
+        "L0792",
+        "L0794",
+        "L0796",
+        "L0798",
+        "L0800",
+        "L0806",
+        "L0808",
+        "L0812",
+        "L0814",
+        "L0816",
+        "L0820",
+        "L0828",
+        "L0830",
+        "L0832",
+        "L0857",
+        "L0859",
+        "L0861",
+        "L0867",
+        "L0884",
+        "L0888",
+        "L0890",
+        "L0898",
+        "L0904",
+        "L0906",
+        "L0910",
+        "L0916",
+        "L0922",
+        "L0924",
+        "L0926",
+        "L0928",
+        "L0930",
+        "L0945",
+        "L0947",
+        "L0949",
+        "L0953",
+        "L0955",
+        "L0958",
+        "L0960",
+        "L0962",
+        "L0964",
+        "L0972",
+        "L0974",
+        "L0976",
+        "L0980",
+        "L0982",
+        "L0986",
+        "L0988",
+        "L0992",
+        "L1005"
+      ],
+      "source_layers": [
+        "徐松原文",
+        "張穆校補"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0189",
+      "category": "用語",
+      "name": "皇城",
+      "reading": "",
+      "description": "〈北當皇城朱雀門，南出抵終南山八十里。〉",
+      "refs": [
+        "L0723",
+        "L0743",
+        "L0747",
+        "L0750",
+        "L0751",
+        "L0847",
+        "L0851",
+        "L0893",
+        "L0898"
+      ],
+      "source_layers": [
+        "張穆校補",
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0190",
+      "category": "用語",
+      "name": "東都",
+      "reading": "",
+      "description": "〈門東七里長樂坡上有長樂驛，下臨滻水。至德二載，改為達禮門。《兩京道里記》曰：通化門改達禮門，識者曰：「三年之喪，天下達禮，非嘉名。」三年而玄、肅晏駕，還復舊名也。裴度、李吉甫、李光頭之出鎮，天手皆御此門送之。李義琰致仕歸東都，公卿餞於此門外。〉",
+      "refs": [
+        "L0727",
+        "L0789"
+      ],
+      "source_layers": [
+        "張穆校補"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0191",
+      "category": "用語",
+      "name": "驛",
+      "reading": "",
+      "description": "〈門東七里長樂坡上有長樂驛，下臨滻水。至德二載，改為達禮門。《兩京道里記》曰：通化門改達禮門，識者曰：「三年之喪，天下達禮，非嘉名。」三年而玄、肅晏駕，還復舊名也。裴度、李吉甫、李光頭之出鎮，天手皆御此門送之。李義琰致仕歸東都，公卿餞於此門外。〉",
+      "refs": [
+        "L0727"
+      ],
+      "source_layers": [
+        "張穆校補"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0192",
+      "category": "用語",
+      "name": "坊",
+      "reading": "",
+      "description": "〈同昌公主葬，懿宗與郭淑妃御延興門哭送。按《通鑑》《隋紀》，李淵遷館於安興坊。胡身之注：安興坊蓋在安興門外。又引《雍錄》，長安城東面三門，有安興。是延興先為安興，不知何時改。〉",
+      "refs": [
+        "L0731",
+        "L0742",
+        "L0743",
+        "L0744",
+        "L0746",
+        "L0749",
+        "L0750",
+        "L0751",
+        "L0752",
+        "L0753",
+        "L0759",
+        "L0763",
+        "L0771",
+        "L0775",
+        "L0779",
+        "L0780",
+        "L0784",
+        "L0801",
+        "L0803",
+        "L0810",
+        "L0821",
+        "L0822",
+        "L0826",
+        "L0834",
+        "L0835",
+        "L0836",
+        "L0838",
+        "L0839",
+        "L0841",
+        "L0842",
+        "L0845",
+        "L0848",
+        "L0849",
+        "L0851",
+        "L0854",
+        "L0855",
+        "L0869",
+        "L0870",
+        "L0871",
+        "L0874",
+        "L0882",
+        "L0891",
+        "L0892",
+        "L0893",
+        "L0894",
+        "L0896",
+        "L0900",
+        "L0903",
+        "L0904",
+        "L0931",
+        "L0936",
+        "L0938",
+        "L0939",
+        "L0951",
+        "L0956",
+        "L0962",
+        "L0963",
+        "L0978",
+        "L0982",
+        "L0984",
+        "L0993",
+        "L0994",
+        "L0995",
+        "L0996",
+        "L0999",
+        "L1001",
+        "L1007",
+        "L1008",
+        "L1009",
+        "L1011"
+      ],
+      "source_layers": [
+        "張穆校補",
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0193",
+      "category": "用語",
+      "name": "池",
+      "reading": "",
+      "description": "〈西出趣昆明池。〉",
+      "refs": [
+        "L0735",
+        "L0753",
+        "L0766",
+        "L0833",
+        "L0954",
+        "L0999"
+      ],
+      "source_layers": [
+        "張穆校補",
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0194",
+      "category": "用語",
+      "name": "宮城",
+      "reading": "",
+      "description": "北面即禁苑之南面也，三門皆當宮城西。中景曜門，東芳林門，",
+      "refs": [
+        "L0738"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0195",
+      "category": "用語",
+      "name": "市",
+      "reading": "",
+      "description": "〈隋曰華林門，北人苑。《舊書高士廉傳：》誅隱太子，士廉率吏卒馳至芳休門。元和十三年，西市百姓於芳林門置無遮僧齋。〉",
+      "refs": [
+        "L0739",
+        "L0744",
+        "L0749",
+        "L0751",
+        "L0765",
+        "L0868",
+        "L0869",
+        "L0995"
+      ],
+      "source_layers": [
+        "張穆校補",
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0196",
+      "category": "用語",
+      "name": "西市",
+      "reading": "",
+      "description": "〈隋曰華林門，北人苑。《舊書高士廉傳：》誅隱太子，士廉率吏卒馳至芳休門。元和十三年，西市百姓於芳林門置無遮僧齋。〉",
+      "refs": [
+        "L0739",
+        "L0749"
+      ],
+      "source_layers": [
+        "張穆校補",
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0197",
+      "category": "用語",
+      "name": "街",
+      "reading": "",
+      "description": "郭中南北十四街，東西十一街，其間列置諸坊，",
+      "refs": [
+        "L0742",
+        "L0743",
+        "L0744",
+        "L0746",
+        "L0747",
+        "L0749",
+        "L0750",
+        "L0751",
+        "L0752",
+        "L0755",
+        "L0761",
+        "L0783",
+        "L0804",
+        "L0845",
+        "L0846",
+        "L0848",
+        "L0851",
+        "L0854",
+        "L0869",
+        "L0874",
+        "L0875",
+        "L0881",
+        "L0893",
+        "L0896",
+        "L0903",
+        "L0905",
+        "L0938",
+        "L0939",
+        "L0950",
+        "L0962",
+        "L0984",
+        "L1011"
+      ],
+      "source_layers": [
+        "徐松原文",
+        "張穆校補"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0198",
+      "category": "用語",
+      "name": "道觀",
+      "reading": "",
+      "description": "〈城中一百八坊。韋述《記》曰：其中有折街府四，僧寺六十四，尼寺二十七，道士觀十，女觀六，波斯寺二，胡襖祠四。隋大業初有寺一百二十，謂之道場；有道觀十，謂之玄壇。天寶後所增不在其數。〉",
+      "refs": [
+        "L0746"
+      ],
+      "source_layers": [
+        "張穆校補"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0199",
+      "category": "用語",
+      "name": "尼寺",
+      "reading": "",
+      "description": "〈城中一百八坊。韋述《記》曰：其中有折街府四，僧寺六十四，尼寺二十七，道士觀十，女觀六，波斯寺二，胡襖祠四。隋大業初有寺一百二十，謂之道場；有道觀十，謂之玄壇。天寶後所增不在其數。〉",
+      "refs": [
+        "L0746",
+        "L0768",
+        "L0939",
+        "L0966",
+        "L0967",
+        "L0968"
+      ],
+      "source_layers": [
+        "張穆校補",
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0200",
+      "category": "用語",
+      "name": "朱雀門街",
+      "reading": "",
+      "description": "當皇城南面朱雀門，有南北大街曰朱雀門街，東西廣百步。",
+      "refs": [
+        "L0747",
+        "L0752",
+        "L0845",
+        "L0846",
+        "L1011"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0201",
+      "category": "用語",
+      "name": "東市",
+      "reading": "",
+      "description": "萬年、長安二縣以此街為界，萬年領街東五十四坊及東市；長安領街西五十四坊及西市。",
+      "refs": [
+        "L0749"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0202",
+      "category": "用語",
+      "name": "女冠觀",
+      "reading": "",
+      "description": "西南隅，至德女冠觀。",
+      "refs": [
+        "L0754",
+        "L0855",
+        "L0998"
+      ],
+      "source_layers": [
+        "徐松原文",
+        "張穆校補"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0203",
+      "category": "用語",
+      "name": "旅館",
+      "reading": "",
+      "description": "旅館。",
+      "refs": [
+        "L0760",
+        "L0929"
+      ],
+      "source_layers": [
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0204",
+      "category": "用語",
+      "name": "園",
+      "reading": "",
+      "description": "〈寺院半以東，隋陽帝在藩舊宅，武德中賜尚書左僕射蕭璃為西園。後璃子銳尚襄城公主，詔別營主第。主辭以姑婦異居有關禮則，因固陳請，乃取園地充主第。又辭公主榮戟，不欲異門，乃併施踽之院門。襄城薨後，官市為英王宅。文明元年，高宗崩後百日，立為大獻福寺，度僧二百人以實之。天授元年，改為薦福",
+      "refs": [
+        "L0765",
+        "L0875",
+        "L0880",
+        "L1006",
+        "L1007"
+      ],
+      "source_layers": [
+        "張穆校補",
+        "徐松原文"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0205",
+      "category": "用語",
+      "name": "私第",
+      "reading": "",
+      "description": "〈鄭納《柳嘉泰碑》：終於長安開化里之私第。〉",
+      "refs": [
+        "L0773",
+        "L0789",
+        "L0792",
+        "L0884",
+        "L0906",
+        "L0920",
+        "L0924",
+        "L0945",
+        "L0949",
+        "L0986"
+      ],
+      "source_layers": [
+        "張穆校補"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0206",
+      "category": "用語",
+      "name": "甲第",
+      "reading": "",
+      "description": "〈延景即牢王憲之外祖，昕即薛王業之舅，皆是親王外家。甲第並列上，京城美之。〉",
+      "refs": [
+        "L0785",
+        "L0789",
+        "L0800"
+      ],
+      "source_layers": [
+        "張穆校補"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0207",
+      "category": "用語",
+      "name": "南內",
+      "reading": "",
+      "description": "昭國鄭相惡其汗，謂素曰：「弟子為伐此樹，各植一松也。」及暮，素戲祝曰：「我種汝二十餘年，汝以汗為人所惡。來崴若復有汗，我必薪之。」自是無汗。天王閣，長慶中造。本在春明門內，與南內連牆。其形高大，為天下之最。大和二年，敕移就此寺，拆時腹中得布五百端，漆數十筒。寺有左顧蛤像、于闐玉佛",
+      "refs": [
+        "L0824"
+      ],
+      "source_layers": [
+        "張穆校補"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0208",
+      "category": "用語",
+      "name": "家廟",
+      "reading": "",
+      "description": "忠武軍節度使曲環家廟。太子賓客、燕國公于頓家廟。",
+      "refs": [
+        "L0829",
+        "L0904",
+        "L0955",
+        "L1004",
+        "L1005",
+        "L1006"
+      ],
+      "source_layers": [
+        "徐松原文",
+        "張穆校補"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0209",
+      "category": "用語",
+      "name": "進奏院",
+      "reading": "",
+      "description": "西川、齊州進奏院。",
+      "refs": [
+        "L0864",
+        "L0865",
+        "L0891",
+        "L0927"
+      ],
+      "source_layers": [
+        "徐松原文",
+        "張穆校補"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0210",
+      "category": "用語",
+      "name": "倉",
+      "reading": "",
+      "description": "〈按司空圖避賊常平倉下，蓋即此常平院也。詳下司空圖宅。〉",
+      "refs": [
+        "L0873",
+        "L0890"
+      ],
+      "source_layers": [
+        "張穆校補"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0211",
+      "category": "用語",
+      "name": "庫",
+      "reading": "",
+      "description": "先天二年，敕出內庫錢二千萬，巧匠一千人，重修之。聖容院門外鬼神數壁，自內移來，畫跡甚異，鬼所執野雞似覺毛起。庫院鬼子母，貞元中李真畫。〉",
+      "refs": [
+        "L0876"
+      ],
+      "source_layers": [
+        "張穆校補"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    },
+    {
+      "id": "E0212",
+      "category": "用語",
+      "name": "山池",
+      "reading": "",
+      "description": "〈本宋王元禮宅。僥鳳二年，吐蕃入寇，求太平公主和親，不許，乃立此觀，公主出家為女冠。初以頒政坊宅為太平觀，尋徒於此，公主居之，其頒政坊觀改為太清觀。公主後降薛紹，不復入觀，西有駙馬都尉陽臣交山池，本徐王元禮之池。〉",
+      "refs": [
+        "L0999"
+      ],
+      "source_layers": [
+        "張穆校補"
+      ],
+      "gis": null,
+      "note": "",
+      "volume": "卷二"
+    }
+  ],
+  "note": "作業底本B2の暫定抽出。寺観・邸宅官署は徐松原文の条目と既存GIS施設名の出現から抽出。人物は宅・家廟名からの推定を含む。GISは対応／推定同定（要確認）／未収録に区分。"
+}

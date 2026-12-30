@@ -1,0 +1,129 @@
+{
+  "total_lines": 3955,
+  "translate_target_lines": 3945,
+  "translated_lines": 3945,
+  "missing_lines": 0,
+  "translation_chars": 191037,
+  "original_chars": 131785,
+  "per_volume": [
+    {
+      "volume": "卷一",
+      "label": "卷一",
+      "first_line_id": "L0001",
+      "last_line_id": "L0711",
+      "lines_total": 711,
+      "translate_target_lines": 705,
+      "translated_lines": 705,
+      "missing_lines": 0,
+      "missing_sample": [],
+      "excluded_lines": 6,
+      "complete": true,
+      "original_chars": 22371,
+      "translation_chars": 30759,
+      "source_layers": {
+        "徐松原文": 362,
+        "張穆校補": 349
+      },
+      "notes": 8
+    },
+    {
+      "volume": "卷二",
+      "label": "卷二",
+      "first_line_id": "L0712",
+      "last_line_id": "L1011",
+      "lines_total": 300,
+      "translate_target_lines": 300,
+      "translated_lines": 300,
+      "missing_lines": 0,
+      "missing_sample": [],
+      "excluded_lines": 0,
+      "complete": true,
+      "original_chars": 10299,
+      "translation_chars": 15394,
+      "source_layers": {
+        "徐松原文": 151,
+        "張穆校補": 149
+      },
+      "notes": 1
+    },
+    {
+      "volume": "卷三",
+      "label": "卷三",
+      "first_line_id": "L1012",
+      "last_line_id": "L1863",
+      "lines_total": 852,
+      "translate_target_lines": 852,
+      "translated_lines": 852,
+      "missing_lines": 0,
+      "missing_sample": [],
+      "excluded_lines": 0,
+      "complete": true,
+      "original_chars": 31501,
+      "translation_chars": 47123,
+      "source_layers": {
+        "徐松原文": 415,
+        "張穆校補": 437
+      },
+      "notes": 5
+    },
+    {
+      "volume": "卷四",
+      "label": "卷四",
+      "first_line_id": "L1864",
+      "last_line_id": "L2595",
+      "lines_total": 732,
+      "translate_target_lines": 732,
+      "translated_lines": 732,
+      "missing_lines": 0,
+      "missing_sample": [],
+      "excluded_lines": 0,
+      "complete": true,
+      "original_chars": 23927,
+      "translation_chars": 34464,
+      "source_layers": {
+        "徐松原文": 373,
+        "張穆校補": 359
+      },
+      "notes": 2
+    },
+    {
+      "volume": "卷五",
+      "label": "卷五",
+      "first_line_id": "L2596",
+      "last_line_id": "L3708",
+      "lines_total": 1113,
+      "translate_target_lines": 1109,
+      "translated_lines": 1109,
+      "missing_lines": 0,
+      "missing_sample": [],
+      "excluded_lines": 4,
+      "complete": true,
+      "original_chars": 28719,
+      "translation_chars": 40857,
+      "source_layers": {
+        "徐松原文": 612,
+        "張穆校補": 501
+      },
+      "notes": 4
+    },
+    {
+      "volume": "校補記_程鴻詔",
+      "label": "校補記（程鴻詔）",
+      "first_line_id": "L3709",
+      "last_line_id": "L3955",
+      "lines_total": 247,
+      "translate_target_lines": 247,
+      "translated_lines": 247,
+      "missing_lines": 0,
+      "missing_sample": [],
+      "excluded_lines": 0,
+      "complete": true,
+      "original_chars": 14968,
+      "translation_chars": 22440,
+      "source_layers": {
+        "程鴻詔校補記": 247
+      },
+      "notes": 3
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "title": "唐兩京城坊考 校注候補（Phase 1）",
+  "note": "作業底本B2（ctext 2136684 畿輔叢書本）のOCR疑義・異同。原文は書き換えず、校注として列記する。全件の校勘ではなく、明白なもの・代表的なものの抜粋。",
+  "count": 23,
+  "notes": [
+    {
+      "id": "N001",
+      "volume": "卷一",
+      "line_id": "L0012",
+      "original": "官城，東西四里",
+      "reading": "宮城，東西四里",
+      "type": "OCR誤認",
+      "basis": "「官」と「宮」の字形類似による誤認と見られる。長安志GIS・文脈では「宮城」。",
+      "confidence": "高",
+      "translation_note": "訳文では「宮城」として訳した。"
+    },
+    {
+      "id": "N002",
+      "volume": "卷一",
+      "line_id": "L0014",
+      "original": "南印皇城",
+      "reading": "南即皇城",
+      "type": "OCR誤認",
+      "basis": "「印」は「即」の誤認と見られる（南はすなわち皇城に接する）。",
+      "confidence": "高",
+      "translation_note": "訳文では「即」として訳した。"
+    },
+    {
+      "id": "N003",
+      "volume": "卷一",
+      "line_id": "L0016",
+      "original": "共正牙曰太極殿",
+      "reading": "其正牙曰太極殿",
+      "type": "OCR誤認",
+      "basis": "「共」は「其」の誤認と見られる。",
+      "confidence": "高",
+      "translation_note": "訳文では「その」として訳した。"
+    },
+    {
+      "id": "N004",
+      "volume": "卷一",
+      "line_id": "L0014",
+      "original": "為掖庭官",
+      "reading": "為掖庭宮",
+      "type": "OCR誤認",
+      "basis": "「官」は「宮」の誤認と見られる（掖庭宮）。",
+      "confidence": "高",
+      "translation_note": "訳文では「掖庭宮」として訳した。"
+    },
+    {
+      "id": "N005",
+      "volume": "卷一",
+      "line_id": "L0044",
+      "original": "左右廷明門",
+      "reading": "左右延明門",
+      "type": "OCR誤認",
+      "basis": "「廷」は「延」の誤認と見られる（左延明門・右延明門）。直後の注には「右延明門」と正しく見える。",
+      "confidence": "高",
+      "translation_note": "訳文では「延明門」として訳した。"
+    },
+    {
+      "id": "N006",
+      "volume": "卷一",
+      "line_id": "L0045",
+      "original": "在東者左廷明門",
+      "reading": "在東者左延明門",
+      "type": "OCR誤認",
+      "basis": "「廷」は「延」の誤認。同じ注内の「右延明門」に合わせる。",
+      "confidence": "高",
+      "translation_note": "訳文では「延明門」として訳した。"
+    },
+    {
+      "id": "N007",
+      "volume": "卷一",
+      "line_id": "L0297",
+      "original": "大府寺",
+      "reading": "太府寺",
+      "type": "OCR誤認",
+      "basis": "唐代の官司名は「太府寺」。「大」と「太」の誤認と見られる。",
+      "confidence": "高",
+      "translation_note": "訳文では「太府寺」として訳した。"
+    },
+    {
+      "id": "N008",
+      "volume": "卷三",
+      "line_id": "L1017",
+      "original": "《酉陽維俎》",
+      "reading": "《酉陽雜俎》",
+      "type": "書名OCR誤認",
+      "basis": "唐・段成式の書名は『酉陽雑俎』。「維」は「雜」の誤認と見られる。",
+      "confidence": "高",
+      "translation_note": "訳文では『酉陽雑俎』として訳した。"
+    },
+    {
+      "id": "N009",
+      "volume": "卷三",
+      "line_id": "L1017",
+      "original": "本高力土宅",
+      "reading": "本高力士宅",
+      "type": "OCR誤認",
+      "basis": "高力士は玄宗朝の宦官。「土」は「士」の誤認と見られる。同文に「力士設齋」とある。",
+      "confidence": "高",
+      "translation_note": "訳文では「高力士」として訳した。"
+    },
+    {
+      "id": "N010",
+      "volume": "卷三",
+      "line_id": "L1017",
+      "original": "天資九年捨為寺",
+      "reading": "天寶九載捨為寺",
+      "type": "OCR誤認",
+      "basis": "年号は「天寶」。「資」は「寶」の誤認と見られる。「九年」は唐制では「九載」とも。",
+      "confidence": "高",
+      "translation_note": "訳文では「天宝九載」として訳した。"
+    },
+    {
+      "id": "N011",
+      "volume": "卷三",
+      "line_id": "L1042",
+      "original": "給事即李伏奴宅",
+      "reading": "給事中李伏奴宅",
+      "type": "OCR誤認",
+      "basis": "官名は「給事中」。「即」は「中」の誤認と見られる。",
+      "confidence": "高",
+      "translation_note": "訳文では「給事中」として訳した。"
+    },
+    {
+      "id": "N012",
+      "volume": "卷五",
+      "line_id": "L2606",
+      "original": "號為洛湯宮",
+      "reading": "號為洛陽宮",
+      "type": "OCR誤認",
+      "basis": "「洛湯」は「洛陽」の誤認と見られる。",
+      "confidence": "高",
+      "translation_note": "訳文では「洛陽宮」として訳した。"
+    },
+    {
+      "id": "N013",
+      "volume": "卷五",
+      "line_id": "L3301",
+      "original": "次北臨闐坊",
+      "reading": "次北臨閶坊",
+      "type": "坊名OCR疑義",
+      "basis": "唐洛陽の坊名は「臨閶坊」。「闐」は「閶」の誤認と見られる。",
+      "confidence": "中",
+      "translation_note": "訳文では「臨閶坊」として訳した。"
+    },
+    {
+      "id": "N014",
+      "volume": "卷五",
+      "line_id": "L3302",
+      "original": "次北廷福坊",
+      "reading": "次北延福坊",
+      "type": "坊名OCR疑義",
+      "basis": "「廷」は「延」の誤認と見られる（延福坊）。",
+      "confidence": "中",
+      "translation_note": "訳文では「延福坊」として訳した。"
+    },
+    {
+      "id": "N015",
+      "volume": "卷五",
+      "line_id": "L3081",
+      "original": "次北崇改坊",
+      "reading": "次北崇政坊",
+      "type": "坊名OCR疑義",
+      "basis": "「改」は「政」の誤認と見られる（崇政坊）。",
+      "confidence": "中",
+      "translation_note": "訳文では「崇政坊」として訳した。"
+    },
+    {
+      "id": "N016",
+      "volume": "卷四",
+      "line_id": "L1921",
+      "original": "次南廷祚坊",
+      "reading": "次南延祚坊",
+      "type": "坊名OCR疑義",
+      "basis": "「廷」は「延」の誤認と見られる（延祚坊）。",
+      "confidence": "中",
+      "translation_note": "訳文では「延祚坊」として訳した。"
+    },
+    {
+      "id": "N017",
+      "volume": "卷三",
+      "line_id": "L1556",
+      "original": "京師宣乎坊",
+      "reading": "京師宣平坊",
+      "type": "坊名OCR疑義",
+      "basis": "「乎」は「平」の誤認と見られる（宣平坊）。",
+      "confidence": "中",
+      "translation_note": "訳文では「宣平坊」として訳した。"
+    },
+    {
+      "id": "N018",
+      "volume": "校補記_程鴻詔",
+      "line_id": "L3830",
+      "original": "西京宣乎坊",
+      "reading": "西京宣平坊",
+      "type": "坊名OCR疑義",
+      "basis": "「乎」は「平」の誤認と見られる（宣平坊）。",
+      "confidence": "中",
+      "translation_note": "訳文では「宣平坊」として訳した。"
+    },
+    {
+      "id": "N019",
+      "volume": "卷四",
+      "line_id": "L1867",
+      "original": "次南□□坊",
+      "reading": "次南〔坊名欠字〕坊",
+      "type": "欠字",
+      "basis": "底本（ctext 2136684）で坊名が二口に作る。B1・Aにも該当坊名の確定は困難で、張穆校補注にも「或此缺坊為殖業歟」とある。",
+      "confidence": "高",
+      "translation_note": "訳文では「次南〔坊名欠字〕坊」と訳した。"
+    },
+    {
+      "id": "N020",
+      "volume": "卷二",
+      "line_id": "L0714",
+      "original": "右抵澧水",
+      "reading": "右抵豐水",
+      "type": "OCR疑義",
+      "basis": "長安城の西を流れるのは豐水（沣水）。「澧」は字形または版による異同と見られる。B1も「澧水」に作るため底本間の異同。",
+      "confidence": "中",
+      "translation_note": "訳文では「豐水」として訳し、原文の「澧水」を校注に示した。"
+    },
+    {
+      "id": "N021",
+      "volume": "卷一",
+      "line_id": "L0032",
+      "original": "明皇時，鳳皇飛集通訓門，詔改凰皇門",
+      "reading": "明皇時，鳳凰飛集通訓門，詔改鳳凰門",
+      "type": "異体字・異同",
+      "basis": "「鳳皇」は「鳳凰」の通用表記。長安志GISの施設名は「鳳凰門」。",
+      "confidence": "中",
+      "translation_note": "訳文では「鳳凰門」として訳した。"
+    },
+    {
+      "id": "N022",
+      "volume": "校補記_程鴻詔",
+      "line_id": "L3730",
+      "original": "注：}}",
+      "reading": "注：",
+      "type": "記号混入",
+      "basis": "校補記の底本に「}}」が混入（OCR・記号化の名残と見られる）。本文の意味には関与しない。",
+      "confidence": "高",
+      "translation_note": "訳文では余分な「}}」を除いて訳した。"
+    },
+    {
+      "id": "N023",
+      "volume": "校補記_程鴻詔",
+      "line_id": "L3728",
+      "original": "〈補：〉",
+      "reading": "〈補：〉（内容欠落）",
+      "type": "注記の空欄",
+      "basis": "「補：」の後に内容がなく、注記の欠落またはOCR欠損と見られる。",
+      "confidence": "中",
+      "translation_note": "訳文では「（補：内容欠落）」と注記した。"
+    }
+  ]
+}

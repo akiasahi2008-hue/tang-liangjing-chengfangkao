@@ -1,0 +1,101 @@
+{
+  "total_lines": 3955,
+  "kinds": {
+    "map": 10,
+    "h2": 31,
+    "prose": 3914
+  },
+  "scopes": {
+    "exclude": 10,
+    "translate": 3945
+  },
+  "source_layers": {
+    "徐松原文": 1913,
+    "張穆校補": 1795,
+    "程鴻詔校補記": 247
+  },
+  "translate_lines": 3945,
+  "exclude_lines": 10,
+  "per_volume": [
+    {
+      "volume": "卷一",
+      "first_line_id": "L0001",
+      "last_line_id": "L0711",
+      "lines": 711,
+      "translate_lines": 705,
+      "exclude_lines": 6,
+      "source_layers": {
+        "徐松原文": 362,
+        "張穆校補": 349
+      },
+      "translate_original_chars": 22371
+    },
+    {
+      "volume": "卷二",
+      "first_line_id": "L0712",
+      "last_line_id": "L1011",
+      "lines": 300,
+      "translate_lines": 300,
+      "exclude_lines": 0,
+      "source_layers": {
+        "徐松原文": 151,
+        "張穆校補": 149
+      },
+      "translate_original_chars": 10299
+    },
+    {
+      "volume": "卷三",
+      "first_line_id": "L1012",
+      "last_line_id": "L1863",
+      "lines": 852,
+      "translate_lines": 852,
+      "exclude_lines": 0,
+      "source_layers": {
+        "徐松原文": 415,
+        "張穆校補": 437
+      },
+      "translate_original_chars": 31501
+    },
+    {
+      "volume": "卷四",
+      "first_line_id": "L1864",
+      "last_line_id": "L2595",
+      "lines": 732,
+      "translate_lines": 732,
+      "exclude_lines": 0,
+      "source_layers": {
+        "徐松原文": 373,
+        "張穆校補": 359
+      },
+      "translate_original_chars": 23927
+    },
+    {
+      "volume": "卷五",
+      "first_line_id": "L2596",
+      "last_line_id": "L3708",
+      "lines": 1113,
+      "translate_lines": 1109,
+      "exclude_lines": 4,
+      "source_layers": {
+        "徐松原文": 612,
+        "張穆校補": 501
+      },
+      "translate_original_chars": 28719
+    },
+    {
+      "volume": "校補記_程鴻詔",
+      "first_line_id": "L3709",
+      "last_line_id": "L3955",
+      "lines": 247,
+      "translate_lines": 247,
+      "exclude_lines": 0,
+      "source_layers": {
+        "程鴻詔校補記": 247
+      },
+      "translate_original_chars": 14968
+    }
+  ],
+  "policy": "B2（畿輔叢書本）を暫定作業底本とし、文字は変更しない。巻一〜五は〈…〉の内外で徐松原文／張穆校補に分割。校補記は全行を程鴻詔校補記とする。180字超は句読点で追加分割。",
+  "rejoin_verified": true,
+  "rejoin_chars": 131841
+}

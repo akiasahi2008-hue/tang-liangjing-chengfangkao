@@ -34,20 +34,46 @@
 └─ assets/                            画像等（現在は空）
 ```
 
-## Phase 0 の状態
+## Phase 0 / Phase 1 の状態
 
-- T0-1（フォルダ構成・README・.gitignore）: 完了（ローカルのみ、未commit）
-- T0-2（底本候補の確認・整形原文）: 調査・暫定整形・統計を完了。**底本採用と範囲（張穆校補を含むか）は所有者判断待ち**。
-- T0-3（既存出典との重複率・地図連携設計案）: 完了（`PHASE0_REPORT.md` 参照）。
-- Phase 1（行分割・全訳・抽出）には未着手。
+- Phase 0（T0-1〜T0-3）: 完了・commit/push 済み（`089df7a4446119005546bcd3fc83795ab8d73d29`）。詳細は `PHASE0_REPORT.md`。
+- Phase 1（T1-1〜T1-2）: **作業底本B2（ctext畿輔叢書本）を暫定底本として進行中（成果物は未commit）**。範囲は所有者判断により徐松原文＋張穆校補＋程鴻詔校補記。詳細は `PHASE1_REPORT.md`。
+- 底本は未確定。候補A（識典古籍OCR）・候補B1（ctext 273359）を対校資料とする。
+- Phase 2（ページ実装）・FTPアップロードは未実施。
+
+## Phase 1 の主なファイル
+
+```
+原文/
+├─ 唐兩京城坊考_整形原文.txt / 行対応表.json / 行対応表.csv
+├─ 校注.json / 校注_OCR疑義.md / 利用条件記録.md / 詩句分割.json
+和訳/
+├─ 訳文/巻一.json〜校補記_程鴻詔.json
+├─ 唐兩京城坊考_和訳.json / .txt / .md / 訳文統計.json
+解説/
+├─ 抽出_巻一.json〜抽出_校補記_程鴻詔.json / 抽出_全体.json
+├─ GIS対応表_長安.json / 洛陽唐レイヤー材料.json / 北魏参考対応.json
+└─ 詩注記.json
+```
 
 ## スクリプト
 
 ```powershell
+# Phase 0
 python scripts/phase0_build_source.py   # 候補Aの生TSV・暫定整形本文・除去記録を生成
 python scripts/phase0_stats.py          # 規模・ノイズ・校補注統計 -> 原文/phase0_metrics.json
 python scripts/phase0_overlap.py        # 既存出典との重複率 -> 原文/phase0_overlap.json
 python scripts/fetch_ctext_phase0.py    # ctext対校テキストの再取得（任意）
+
+# Phase 1
+python scripts/phase1_build_source.py   # B2から整形原文を生成
+python scripts/split_lines.py           # 行分割 -> 原文/行対応表.json
+python scripts/extract_notes.py         # 校注候補 -> 原文/校注.json
+python scripts/extract_poems.py         # 詩注記・詩句分割
+python scripts/phase1_extract.py        # 抽出・GIS対応・洛陽材料
+python scripts/merge_translation.py     # 和訳JSON統合
+python scripts/validate_phase1.py       # Phase 1 検証
+python scripts/phase1_report.py         # PHASE1_REPORT.md 生成
 ```
 
-依存: Python 3.12、`requests`、`beautifulsoup4`、`opencc`。
+依存: Python 3.12、`requests`、`beautifulsoup4`、`opencc`、`rapidfuzz`。

@@ -1,0 +1,49 @@
+{
+  "base_text": "候補B2 ctext Wiki res=2136684（《畿輔叢書》本《唐兩京城坊攷》＋程鴻詔校補記）",
+  "base_status": "底本未確定（暫定作業底本）",
+  "collation": [
+    "候補A 識典古籍 CADAL02086802（連筠簃叢書本OCR）",
+    "候補B1 ctext Wiki res=273359"
+  ],
+  "note": "文字は変更しない。〈…〉はB2では張穆校補注、校補記内では程鴻詔の補注。",
+  "volumes": [
+    {
+      "id": "卷一",
+      "chars": 22404,
+      "lines": 57,
+      "path": "原文/候補B_ctext_2136684_畿輔叢書本/卷一.txt"
+    },
+    {
+      "id": "卷二",
+      "chars": 10299,
+      "lines": 51,
+      "path": "原文/候補B_ctext_2136684_畿輔叢書本/卷二.txt"
+    },
+    {
+      "id": "卷三",
+      "chars": 31501,
+      "lines": 111,
+      "path": "原文/候補B_ctext_2136684_畿輔叢書本/卷三.txt"
+    },
+    {
+      "id": "卷四",
+      "chars": 23927,
+      "lines": 163,
+      "path": "原文/候補B_ctext_2136684_畿輔叢書本/卷四.txt"
+    },
+    {
+      "id": "卷五",
+      "chars": 28742,
+      "lines": 364,
+      "path": "原文/候補B_ctext_2136684_畿輔叢書本/卷五.txt"
+    },
+    {
+      "id": "校補記_程鴻詔",
+      "chars": 14968,
+      "lines": 241,
+      "path": "原文/候補B_ctext_2136684_畿輔叢書本/校補記_程鴻詔.txt"
+    }
+  ],
+  "chars_without_newlines": 131841,
+  "lines": 987
+}
