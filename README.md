@@ -37,9 +37,10 @@
 ## Phase 0 / Phase 1 の状態
 
 - Phase 0（T0-1〜T0-3）: 完了・commit/push 済み（`089df7a4446119005546bcd3fc83795ab8d73d29`）。詳細は `PHASE0_REPORT.md`。
-- Phase 1（T1-1〜T1-2）: **作業底本B2（ctext畿輔叢書本）を暫定底本として進行中（成果物は未commit）**。範囲は所有者判断により徐松原文＋張穆校補＋程鴻詔校補記。詳細は `PHASE1_REPORT.md`。
+- Phase 1（T1-1〜T1-2）: 完了・commit/push 済み（`997ba65b5908dd00605c10bd45bd6fb4f60dc200`）。詳細は `PHASE1_REPORT.md`。
+- Phase 2（T2-1〜T2-2）: **実装・validate・FTP dry-run まで完了（成果物は未commit・未push）**。詳細は `PHASE2_REPORT.md`。ページは `和訳/index.html`、スクリーンショットは `assets/screenshot_*.png`。
 - 底本は未確定。候補A（識典古籍OCR）・候補B1（ctext 273359）を対校資料とする。
-- Phase 2（ページ実装）・FTPアップロードは未実施。
+- FTP本番アップロード・Phase 2成果物のcommit/pushは所有者指示待ち。
 
 ## Phase 1 の主なファイル
 

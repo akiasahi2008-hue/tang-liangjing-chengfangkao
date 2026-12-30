@@ -10,8 +10,8 @@
 - [x] T1-2. 抽出（坊・寺観・邸宅官署・人物・用語）とGIS対応（長安マップ施設700・坊109、洛陽マップ施設180・里坊45との突合）
 
 ## Phase 2（ページ実装）
-- [ ] T2-1. 和訳・解説ページ実装（左訳文・右解説カード、行アンカー）
-- [ ] T2-2. OGP/canonical/noscript、LICENSE・出典（既訳の明記を含む）、validate、FTP dry-run
+- [x] T2-1. 和訳・解説ページ実装（左訳文・右解説カード、行アンカー）
+- [x] T2-2. OGP/canonical/noscript、LICENSE・出典（既訳の明記を含む）、validate、FTP dry-run
 
 ## 公開（所有者指示後）
 - [ ] FTPアップロード、commit/push、公開URL確認、ポータル掲載は所有者/Muse側
